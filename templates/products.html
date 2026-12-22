@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import pcard, quote_block %}
+{% set title_tag = t.nav_products %}
+{% set meta_desc = t.products_title %}
+{% block main %}
+<section class="ph-hd"><div class="wrap"><nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / {{ t.nav_products }}</nav><h1>{{ t.products_title }}</h1>
+<div class="tabs">{% for c, items in groups if items %}<a href="#{{ c.key }}">{{ c[lang] }}</a>{% endfor %}</div></div></section>
+{% for c, items in groups if items %}
+<section class="sec {{ 'alt' if loop.index is even }}" id="{{ c.key }}"><div class="wrap"><h2>{{ c[lang] }}</h2><div class="g3">{% for p in items %}{{ pcard(p, lang, purl, cat_name, t) }}{% endfor %}</div></div></section>
+{% endfor %}
+{{ quote_block(t, lang, P, products, site) }}
+{% endblock %}

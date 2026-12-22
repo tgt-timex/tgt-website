@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import bcard, quote_block %}
+{% set title_tag = pick(b,'title',lang) %}
+{% set meta_desc = pick(b,'summary',lang) %}
+{% set og_image = b.image %}
+{% block head %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ pick(b,'title',lang)|tojson }},"image":"{{ site.site_url }}{{ b.image }}","datePublished":"{{ b.date }}","publisher":{"@type":"Organization","name":"TGT TIMEX"}}</script>{% endblock %}
+{% block main %}
+{% set listurl = P ~ ('/chuyen-nha-nong/' if b.category == 'chuyen-nha-nong' else '/giai-phap/' if b.category == 'giai-phap' else '/tin-tuc/') %}
+<article class="sec post {{ 'is-story' if b.category == 'chuyen-nha-nong' }}">
+  <div class="wrap narrow">
+    <nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / <a href="{{ listurl }}">{{ pcat_name[b.category] }}</a></nav>
+    {% if b.series %}<span class="tag tag-story">{{ b.series }} · {{ t.episode }} {{ b.episode }}</span>{% else %}<span class="tag">{{ pcat_name[b.category] }}</span>{% endif %}
+    <h1>{{ pick(b,'title',lang) }}</h1>
+    <p class="meta">{{ b.date }} · {{ site.brand }}</p>
+    <img class="post-img" src="{{ b.image }}" alt="{{ pick(b,'title',lang) }}" width="760" height="507">
+    <div class="prose">{{ pick(b,'body',lang)|md|safe }}</div>
+    {% if lang == 'en' and t.en_note %}<p class="small"><a href="/vi/tin-tuc/{{ b.slug }}/">{{ t.en_note }}</a></p>{% endif %}
+    {% if next_ep %}<a class="next-ep" href="{{ burl(next_ep) }}">{{ t.episode }} {{ next_ep.episode }}: {{ pick(next_ep,'title',lang).split(': ',1)[-1] }} →</a>{% endif %}
+  </div>
+</article>
+{% if related %}<section class="sec alt"><div class="wrap"><h2>{{ t.related_posts }}</h2><div class="g3">{% for x in related %}{{ bcard(x, lang, burl, pcat_name, t) }}{% endfor %}</div></div></section>{% endif %}
+{{ quote_block(t, lang, P, products, site) }}
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import quote_block %}
+{% set title_tag = t.nav_contact %}
+{% block main %}
+<section class="ph-hd"><div class="wrap"><nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / {{ t.nav_contact }}</nav><h1>{{ t.nav_contact }}</h1></div></section>
+<section class="sec"><div class="wrap g3 contact">
+  <div class="cbox"><h3>Hotline / Zalo</h3><p><a href="tel:{{ site.phone }}">{{ site.phone_display }}</a></p><a class="zbtn" href="{{ site.zalo }}" target="_blank" rel="noopener">{{ 'Nhắn Zalo' if lang=='vi' else 'Message on Zalo' }}</a></div>
+  <div class="cbox"><h3>Email</h3><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p><p class="small">{{ 'Phản hồi trong giờ làm việc, thứ Hai đến thứ Bảy.' if lang=='vi' else 'Replies during business hours, Monday to Saturday.' }}</p></div>
+  <div class="cbox"><h3>{{ 'Văn phòng' if lang=='vi' else 'Office' }}</h3><p>{{ site['company_' ~ lang] }}</p><p>{{ site['address_' ~ lang] }}</p><p class="small">{{ t.tax }}: {{ site.tax_code }}</p></div>
+</div>
+<div class="wrap"><iframe class="map" title="map" loading="lazy" src="https://www.google.com/maps?q=KĐT+Geleximco+Lê+Trọng+Tấn+Dương+Nội+Hà+Đông&output=embed"></iframe></div>
+</section>
+{{ quote_block(t, lang, P, products, site) }}
+{% endblock %}

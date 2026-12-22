@@ -1,0 +1,5 @@
+{% extends 'base.html' %}
+{% set title_tag = t.thanks_title %}
+{% block main %}
+<section class="sec center"><div class="wrap narrow"><div class="ok">✓</div><h1>{{ t.thanks_title }}</h1><p class="lead">{{ t.thanks_text }}</p><div class="cta c"><a class="btn" href="{{ P }}/">{{ t.back_home }}</a><a class="btn ghost dk" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a></div></div></section>
+{% endblock %}

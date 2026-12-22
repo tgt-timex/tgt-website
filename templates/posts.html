@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import bcard, quote_block %}
+{% set title_tag = title %}
+{% set meta_desc = intro or title %}
+{% block main %}
+<section class="ph-hd {{ 'story' if not tabs and items and items[0].category == 'chuyen-nha-nong' }}"><div class="wrap"><nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / {{ title }}</nav><h1>{{ title }}</h1>{% if intro %}<p class="lead">{{ intro }}</p>{% endif %}
+{% if tabs %}<div class="tabs ft-tabs"><button class="on" data-f="all">{{ 'Tất cả' if lang=='vi' else 'All' }}</button>{% for k, v in pcat_name.items() %}{% if items|selectattr('category','equalto',k)|list %}<button data-f="{{ k }}">{{ v }}</button>{% endif %}{% endfor %}</div>{% endif %}
+</div></section>
+<section class="sec"><div class="wrap"><div class="g3 post-list">{% for b in items %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div></div></section>
+{{ quote_block(t, lang, P, products, site) }}
+{% endblock %}

@@ -1,0 +1,107 @@
+# Decap CMS – nhân viên TGT đăng nhập tại https://tgt.com.vn/admin/ bằng tài khoản GitHub được mời vào kho mã.
+backend:
+  name: github
+  repo: tgt-timex/tgt-website
+  branch: main
+  commit_messages:
+    create: "Thêm {{collection}} “{{slug}}”"
+    update: "Sửa {{collection}} “{{slug}}”"
+    delete: "Xoá {{collection}} “{{slug}}”"
+    uploadMedia: "Tải ảnh “{{path}}”"
+    deleteMedia: "Xoá ảnh “{{path}}”"
+locale: vi
+site_url: https://tgt.com.vn
+display_url: https://tgt.com.vn
+logo_url: /img/site/logo-tgt.png
+media_folder: static/img/uploads
+public_folder: /img/uploads
+publish_mode: editorial_workflow
+
+collections:
+  - name: posts
+    label: Bài viết
+    label_singular: bài viết
+    folder: content/posts
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{fields.slug}}"
+    summary: "{{date}} · {{category}} · {{title_vi}}"
+    sortable_fields: [date, title_vi, category]
+    view_filters:
+      - { label: "Chuyện nhà nông", field: category, pattern: chuyen-nha-nong }
+      - { label: "Thị trường", field: category, pattern: thi-truong }
+    fields:
+      - { label: "Tiêu đề (tiếng Việt)", name: title_vi, widget: string }
+      - { label: "Đường dẫn (không dấu, nối bằng gạch ngang)", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', 'Chỉ chữ thường không dấu, số và gạch ngang'] }
+      - label: "Chuyên mục"
+        name: category
+        widget: select
+        options:
+          - { label: "Thị trường nông sản", value: "thi-truong" }
+          - { label: "Chuyện nhà nông", value: "chuyen-nha-nong" }
+          - { label: "Giải pháp khách hàng", value: "giai-phap" }
+          - { label: "Năng lực cung ứng", value: "nang-luc" }
+          - { label: "Nhóm sản phẩm", value: "san-pham-chu-luc" }
+      - { label: "Ngày đăng", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+      - { label: "Ảnh đại diện (tỉ lệ 3:2)", name: image, widget: image }
+      - { label: "Tóm tắt (tiếng Việt, 1–2 câu)", name: summary_vi, widget: text }
+      - { label: "Nội dung (tiếng Việt)", name: body_vi, widget: markdown }
+      - { label: "Loạt bài (nếu là chuyện kể nhiều tập)", name: series, widget: string, required: false }
+      - { label: "Tập số", name: episode, widget: number, required: false, value_type: int }
+      - { label: "Tiêu đề (tiếng Anh)", name: title_en, widget: string, required: false }
+      - { label: "Đường dẫn tiếng Anh", name: slug_en, widget: string, required: false }
+      - { label: "Tóm tắt (tiếng Anh)", name: summary_en, widget: text, required: false }
+      - { label: "Nội dung (tiếng Anh)", name: body_en, widget: markdown, required: false }
+      - { label: "Thứ tự (khi trùng ngày)", name: order, widget: number, required: false, value_type: int }
+      - { label: "Ẩn bài (nháp)", name: draft, widget: boolean, required: false, default: false }
+
+  - name: products
+    label: Sản phẩm
+    label_singular: sản phẩm
+    folder: content/products
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{fields.slug}}"
+    summary: "{{order}}. {{title_vi}} ({{category}})"
+    sortable_fields: [order, title_vi, category]
+    fields:
+      - { label: "Tên sản phẩm (tiếng Việt)", name: title_vi, widget: string }
+      - { label: "Đường dẫn", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', 'Chỉ chữ thường không dấu, số và gạch ngang'] }
+      - label: "Nhóm"
+        name: category
+        widget: select
+        options:
+          - { label: "Nông sản hạt", value: "nong-san-hat" }
+          - { label: "Nông sản khô", value: "nong-san-kho" }
+          - { label: "Nông sản tươi", value: "nong-san-tuoi" }
+          - { label: "Khoai tây đông lạnh", value: "che-bien" }
+          - { label: "Xuất khẩu", value: "xuat-khau" }
+          - { label: "Tìm nguồn theo yêu cầu", value: "tim-nguon" }
+      - { label: "Thứ tự hiển thị (số nhỏ lên trước)", name: order, widget: number, value_type: int }
+      - { label: "Sản phẩm lõi (hiện ở trang chủ)", name: featured, widget: boolean, default: false, required: false }
+      - { label: "Mã SKU", name: sku, widget: string, required: false }
+      - { label: "Ảnh (tỉ lệ 3:2)", name: image, widget: image }
+      - { label: "Mô tả ngắn (tiếng Việt)", name: summary_vi, widget: text }
+      - label: "Quy cách tham khảo"
+        name: specs
+        widget: list
+        required: false
+        fields:
+          - { label: "Chỉ tiêu", name: label_vi, widget: string }
+          - { label: "Giá trị", name: value, widget: string }
+          - { label: "Chỉ tiêu (tiếng Anh)", name: label_en, widget: string, required: false }
+      - { label: "Mô tả chi tiết (tiếng Việt)", name: body_vi, widget: markdown, required: false }
+      - { label: "Tên (tiếng Anh)", name: title_en, widget: string, required: false }
+      - { label: "Đường dẫn tiếng Anh", name: slug_en, widget: string, required: false }
+      - { label: "Mô tả ngắn (tiếng Anh)", name: summary_en, widget: text, required: false }
+      - { label: "Mô tả chi tiết (tiếng Anh)", name: body_en, widget: markdown, required: false }
+      - { label: "Ẩn sản phẩm", name: draft, widget: boolean, required: false, default: false }
+
+  - name: pages
+    label: Trang tĩnh
+    files:
+      - { label: "Về TGT", name: gioi-thieu, file: content/pages/gioi-thieu.yml, fields: &pagefields [{label: "Tiêu đề", name: title_vi, widget: string}, {label: "Đường dẫn", name: slug, widget: hidden}, {label: "Mô tả ngắn", name: summary_vi, widget: text}, {label: "Nội dung", name: body_vi, widget: markdown}, {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}, {label: "Mô tả ngắn (EN)", name: summary_en, widget: text, required: false}, {label: "Nội dung (EN)", name: body_en, widget: markdown, required: false}] }
+      - { label: "Năng lực cung ứng", name: nang-luc, file: content/pages/nang-luc.yml, fields: *pagefields }
+      - { label: "Tuyển dụng", name: tuyen-dung, file: content/pages/tuyen-dung.yml, fields: *pagefields }

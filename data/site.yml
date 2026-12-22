@@ -1,0 +1,48 @@
+company_vi: CÔNG TY CỔ PHẦN XUẤT NHẬP KHẨU THƯƠNG MẠI TGT
+company_en: TGT IMPORT EXPORT TRADING JOINT STOCK COMPANY
+brand: TGT TIMEX
+tax_code: "0111571986"
+phone: "0329575866"
+phone_display: 0329 575 866
+zalo: https://zalo.me/0329575866
+email: info@tgt.com.vn
+address_vi: C39-13 KĐT Geleximco, đường Lê Trọng Tấn, phường Dương Nội, TP. Hà Nội
+address_en: C39-13 Geleximco Urban Area, Le Trong Tan Street, Duong Noi Ward, Hanoi, Vietnam
+site_url: https://tgt.com.vn
+
+product_categories:
+  - key: nong-san-hat
+    vi: Nông sản hạt
+    en: Seeds and beans
+  - key: nong-san-kho
+    vi: Nông sản khô
+    en: Dried goods
+  - key: nong-san-tuoi
+    vi: Nông sản tươi
+    en: Fresh produce
+  - key: che-bien
+    vi: Khoai tây đông lạnh
+    en: Frozen potatoes
+  - key: xuat-khau
+    vi: Xuất khẩu
+    en: Export
+  - key: tim-nguon
+    vi: Tìm nguồn theo yêu cầu
+    en: Sourcing on request
+
+post_categories:
+  - key: thi-truong
+    vi: Thị trường nông sản
+    en: Market news
+  - key: chuyen-nha-nong
+    vi: Chuyện nhà nông
+    en: Farm stories
+  - key: giai-phap
+    vi: Giải pháp khách hàng
+    en: Customer solutions
+  - key: nang-luc
+    vi: Năng lực cung ứng
+    en: Capabilities
+  - key: san-pham-chu-luc
+    vi: Nhóm sản phẩm
+    en: Product groups

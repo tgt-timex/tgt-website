@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set full_title = (title_tag ~ ' | ' ~ site.brand) if title_tag else (site.brand ~ ' – ' ~ t.tagline) %}
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ meta_desc|default(t.tagline)|striptags|truncate(160, True, '…') }}">
+{% if noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="canonical" href="{{ site.site_url }}{{ page_alt[lang] }}">
+<link rel="alternate" hreflang="vi" href="{{ site.site_url }}{{ page_alt.vi }}">
+<link rel="alternate" hreflang="en" href="{{ site.site_url }}{{ page_alt.en }}">
+<meta property="og:title" content="{{ full_title }}">
+<meta property="og:description" content="{{ meta_desc|default(t.tagline)|striptags|truncate(200, True, '…') }}">
+<meta property="og:image" content="{{ site.site_url }}{{ og_image|default('/img/site/kho-tgt.webp') }}">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"{{ site.company_vi }}","alternateName":"{{ site.brand }}","url":"{{ site.site_url }}","logo":"{{ site.site_url }}/img/site/logo-tgt.png","telephone":"+84{{ site.phone[1:] }}","email":"{{ site.email }}","taxID":"{{ site.tax_code }}","address":{"@type":"PostalAddress","streetAddress":"{{ site.address_vi }}","addressCountry":"VN"}}</script>
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="{{ P }}/"><img src="/img/site/logo-tgt.png" alt="{{ site.brand }}" width="44" height="44"><span><b>{{ site.brand }}</b><small>{{ t.tagline }}</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="{{ P }}/san-pham/">{{ t.nav_products }}</a>
+      <a href="{{ P }}/giai-phap/">{{ t.nav_solutions }}</a>
+      <a href="{{ P }}/nang-luc/">{{ t.nav_capability }}</a>
+      <a href="{{ P }}/tin-tuc/">{{ t.nav_news }}</a>
+      <a href="{{ P }}/chuyen-nha-nong/">{{ t.nav_stories }}</a>
+      <a href="{{ P }}/gioi-thieu/">{{ t.nav_about }}</a>
+      <a href="{{ P }}/lien-he/">{{ t.nav_contact }}</a>
+      <a class="btn sm mob-only" href="#bao-gia">{{ t.cta_quote }}</a>
+    </nav>
+    <div class="hd-r">
+      <a class="lang" href="{{ page_alt[t.other] }}" hreflang="{{ t.other }}">{{ t.other_label }}</a>
+      <a class="btn sm desk-only" href="{{ P }}/lien-he/#bao-gia">{{ t.cta_quote }}</a>
+      <button class="burger" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+{% block main %}{% endblock %}
+</main>
+<footer class="ft">
+  <div class="wrap ft-g">
+    <div>
+      <a class="logo inv" href="{{ P }}/"><img src="/img/site/logo-tgt.png" alt="" width="40" height="40"><span><b>{{ site.brand }}</b></span></a>
+      <p class="ft-co">{{ site['company_' ~ lang] }}</p>
+      <p>{{ t.tax }}: {{ site.tax_code }}<br>{{ site['address_' ~ lang] }}</p>
+      <p>Hotline / Zalo: <a href="tel:{{ site.phone }}">{{ site.phone_display }}</a><br>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <div>
+      <h4>{{ t.footer_products }}</h4>
+      {% for p in products if p.featured or p.category == 'nong-san-tuoi' %}{% if loop.index <= 7 %}<a href="{{ purl(p) }}">{{ pick(p,'title',lang) }}</a>{% endif %}{% endfor %}
+      <a href="{{ P }}/san-pham/">{{ t.all_products }} →</a>
+    </div>
+    <div>
+      <h4>{{ t.footer_company }}</h4>
+      <a href="{{ P }}/gioi-thieu/">{{ t.nav_about }}</a>
+      <a href="{{ P }}/nang-luc/">{{ t.nav_capability }}</a>
+      <a href="{{ P }}/giai-phap/">{{ t.nav_solutions }}</a>
+      <a href="{{ P }}/tin-tuc/">{{ t.nav_news }}</a>
+      <a href="{{ P }}/chuyen-nha-nong/">{{ t.nav_stories }}</a>
+      <a href="{{ P }}/tuyen-dung/">{{ t.nav_careers }}</a>
+      <a href="{{ P }}/lien-he/">{{ t.nav_contact }}</a>
+    </div>
+  </div>
+  <div class="wrap ft-b">© {{ now.year }} {{ site.brand }}. </div>
+</footer>
+<a class="zalo-fab" href="{{ site.zalo }}" target="_blank" rel="noopener" aria-label="Zalo {{ site.phone_display }}"><svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><path fill="#fff" d="M24 6C13 6 4 13.6 4 23c0 5.3 2.9 10 7.4 13.1L10 42l6.6-3.4c2.3.7 4.8 1.1 7.4 1.1 11 0 20-7.6 20-17S35 6 24 6z"/><text x="24" y="27.5" text-anchor="middle" font-family="Arial" font-weight="700" font-size="11" fill="#0068FF">Zalo</text></svg></a>
+<a class="call-fab" href="tel:{{ site.phone }}" aria-label="{{ site.phone_display }}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

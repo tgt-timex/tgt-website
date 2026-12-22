@@ -1,0 +1,47 @@
+{% macro pcard(p, lang, purl, cat_name, t) -%}
+<a class="card pc" href="{{ purl(p) }}">
+  <div class="ph"><img src="{{ p.image }}" alt="{{ pick(p,'title',lang) }}" loading="lazy" width="760" height="507"></div>
+  <div class="cb"><span class="tag">{{ cat_name[p.category] }}</span><h3>{{ pick(p,'title',lang) }}</h3><p>{{ pick(p,'summary',lang)|truncate(130, True, '…') }}</p><span class="more">{{ t.details }} →</span></div>
+</a>
+{%- endmacro %}
+{% macro bcard(b, lang, burl, pcat_name, t) -%}
+<a class="card bc" href="{{ burl(b) }}" data-cat="{{ b.category }}">
+  <div class="ph"><img src="{{ b.image }}" alt="{{ pick(b,'title',lang) }}" loading="lazy" width="760" height="507">{% if b.series %}<span class="ep">{{ t.episode }} {{ b.episode }}</span>{% endif %}</div>
+  <div class="cb"><span class="tag {{ 'tag-story' if b.category == 'chuyen-nha-nong' }}">{{ pcat_name[b.category] }}</span><h3>{{ pick(b,'title',lang) }}</h3><p>{{ pick(b,'summary',lang)|truncate(140, True, '…') }}</p><span class="meta">{{ b.date }}</span></div>
+</a>
+{%- endmacro %}
+{% macro quote_form(t, lang, P, products, product=None) -%}
+<form class="qf" name="bao-gia" method="POST" action="{{ P }}/cam-on/" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="bao-gia">
+  <input type="hidden" name="language" value="{{ lang }}">
+  <p class="hp"><label>Không điền ô này <input name="bot-field"></label></p>
+  <div class="fg2">
+    <label>{{ t.f_name }} *<input name="name" required autocomplete="name"></label>
+    <label>{{ t.f_phone }} *<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9 +().-]{8,}"></label>
+    <label>{{ t.f_company }}<input name="company" autocomplete="organization"></label>
+    <label>{{ t.f_email }}<input name="email" type="email" autocomplete="email"></label>
+    <label>{{ t.f_product }} *<select name="product" required>
+      <option value="">—</option>
+      {% for p in products %}<option {{ 'selected' if product and p.slug == product.slug }}>{{ pick(p,'title',lang) }}</option>{% endfor %}
+      <option>{{ t.f_other }}</option></select></label>
+    <label>{{ t.f_type }}<select name="customer_type"><option value="">—</option>{% for x in t.f_types %}<option>{{ x }}</option>{% endfor %}</select></label>
+    <label>{{ t.f_time }}<select name="timeline"><option value="">—</option>{% for x in t.f_times %}<option>{{ x }}</option>{% endfor %}</select></label>
+    <label class="span2">{{ t.f_msg }}<textarea name="message" rows="3" placeholder="{{ t.f_msg_ph }}"></textarea></label>
+  </div>
+  <button class="btn" type="submit">{{ t.f_send }}</button>
+</form>
+{%- endmacro %}
+{% macro quote_block(t, lang, P, products, site, product=None) -%}
+<section class="sec quote" id="bao-gia">
+  <div class="wrap q-g">
+    <div class="q-l">
+      <h2>{{ t.form_title }}</h2>
+      <p>{{ t.form_intro }}</p>
+      <a class="zbtn" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a>
+      <a class="pbtn" href="tel:{{ site.phone }}">☎ {{ site.phone_display }}</a>
+      <p class="small">Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    {{ quote_form(t, lang, P, products, product) }}
+  </div>
+</section>
+{%- endmacro %}

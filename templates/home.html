@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import pcard, bcard, quote_block %}
+{% set meta_desc = 'TGT TIMEX nhập khẩu và phân phối đậu tương, vừng, đậu xanh cho cơ sở chế biến, bếp ăn và đại lý tại Hà Nội và miền Bắc. Có hóa đơn VAT, chứng từ kiểm dịch, gửi mẫu trước.' if lang == 'vi' else 'TGT TIMEX imports and distributes soybeans, sesame and mung beans to food processors, kitchens and distributors in Hanoi and Northern Vietnam.' %}
+{% block main %}
+<section class="hero">
+  <img class="hero-bg" src="/img/site/kho-tgt.webp" alt="{{ 'Kho hàng nông sản của TGT TIMEX' if lang=='vi' else 'TGT TIMEX warehouse' }}" fetchpriority="high">
+  <div class="wrap hero-in">
+    {% if lang == 'vi' %}
+    <span class="eyebrow">Nhập khẩu · Kho bãi · Giao hàng tận nơi</span>
+    <h1>Nông sản hạt nhập khẩu cho cơ sở chế biến và đại lý</h1>
+    <p class="lead">Đậu tương, vừng, đậu xanh nhập theo container, có hóa đơn VAT và chứng từ kiểm dịch từng lô. Gửi mẫu trước khi ký, giao từ vài tạ đến nguyên container tại Hà Nội và miền Bắc.</p>
+    {% else %}
+    <span class="eyebrow">Import · Warehousing · Delivery</span>
+    <h1>Imported seeds and beans for food processors and distributors</h1>
+    <p class="lead">Soybeans, sesame and mung beans imported by container, with VAT invoice and phytosanitary documents for every lot. Samples before contract; delivery from a few hundred kilograms to full containers.</p>
+    {% endif %}
+    <div class="cta"><a class="btn" href="#bao-gia">{{ t.cta_quote }}</a><a class="btn ghost" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a></div>
+    <ul class="trust">
+      {% if lang == 'vi' %}<li>Hóa đơn VAT</li><li>Kiểm dịch, C/O từng lô</li><li>Non-GMO có chứng nhận</li><li>Gửi mẫu trước</li>
+      {% else %}<li>VAT invoice</li><li>Phytosanitary &amp; C/O</li><li>Certified non-GMO</li><li>Samples first</li>{% endif %}
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow dk">{{ 'Sản phẩm lõi' if lang=='vi' else 'Core products' }}</span><h2>{{ 'Ba mặt hàng hạt chủ lực' if lang=='vi' else 'Our three core products' }}</h2></div><a class="lnk" href="{{ P }}/san-pham/">{{ t.view_all }} →</a></div>
+    <div class="g3">{% for p in featured[:3] %}{{ pcard(p, lang, purl, cat_name, t) }}{% endfor %}</div>
+    <div class="chips">
+      <div class="chip-row"><b>{{ cat_name['nong-san-tuoi'] }}:</b>{% for p in fresh %}<a href="{{ purl(p) }}">{{ pick(p,'title',lang).split(' nhập')[0].split(' –')[0] }}</a>{% endfor %}</div>
+      <div class="chip-row"><b>{{ 'Mặt hàng khác' if lang=='vi' else 'Other products' }}:</b>{% for p in others %}<a href="{{ purl(p) }}">{{ pick(p,'title',lang) }}</a>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow dk">{{ t.nav_capability }}</span><h2>{{ 'Một đầu mối từ cảng đến kho của bạn' if lang=='vi' else 'One contact from port to your door' }}</h2></div><a class="lnk" href="{{ P }}/nang-luc/">{{ t.details }} →</a></div>
+    <ol class="steps">
+      {% if lang == 'vi' %}
+      <li><b>Nhập khẩu và chọn nguồn</b><span>Chọn nguồn theo chỉ tiêu bạn cần, kiểm tra mẫu trước khi đặt hàng.</span></li>
+      <li><b>Thủ tục hải quan</b><span>Khai báo, kiểm dịch thực vật, an toàn thực phẩm, C/O cho từng lô.</span></li>
+      <li><b>Kho hàng</b><span>Kê pallet, tách khu non-GMO, đo độ ẩm, nhập trước xuất trước.</span></li>
+      <li><b>Giao hàng</b><span>Xe tải và container giao tận kho, theo lịch sản xuất của bạn.</span></li>
+      {% else %}
+      <li><b>Sourcing</b><span>Sourced to your specs, samples checked before ordering.</span></li>
+      <li><b>Customs</b><span>Declaration, plant quarantine, food safety and C/O for each lot.</span></li>
+      <li><b>Warehousing</b><span>Palletised, non-GMO kept separate, moisture checked, FIFO.</span></li>
+      <li><b>Delivery</b><span>Trucks and containers delivered to your site on your schedule.</span></li>
+      {% endif %}
+    </ol>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow dk">{{ t.nav_solutions }}</span><h2>{{ 'Chúng tôi cung ứng cho' if lang=='vi' else 'Who we supply' }}</h2></div><a class="lnk" href="{{ P }}/giai-phap/">{{ t.view_all }} →</a></div>
+    <div class="g3 seg">{% for b in solutions[:6] %}<a class="segc" href="{{ burl(b) }}"><h3>{{ pick(b,'title',lang)|replace('2. ','') }}</h3><p>{{ pick(b,'summary',lang)|truncate(110, True, '…') }}</p></a>{% endfor %}</div>
+  </div>
+</section>
+
+{% if stories %}
+<section class="sec story-band">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow">{{ t.nav_stories }}</span><h2>{{ 'Nông sản cũng có chuyện để kể' if lang=='vi' else 'Produce has stories too' }}</h2><p class="sub">{{ t.stories_intro }}</p></div><a class="lnk" href="{{ P }}/chuyen-nha-nong/">{{ t.view_all }} →</a></div>
+    <div class="g3">{% for b in stories %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow dk">{{ t.nav_news }}</span><h2>{{ t.latest_posts }}</h2></div><a class="lnk" href="{{ P }}/tin-tuc/">{{ t.view_all }} →</a></div>
+    <div class="g3">{% for b in latest %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div>
+  </div>
+</section>
+
+{{ quote_block(t, lang, P, products, site) }}
+{% endblock %}

@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% set title_tag = t.not_found %}
+{% set noindex = True %}
+{% block main %}
+<section class="sec center"><div class="wrap narrow"><div class="ok">404</div><h1>{{ t.not_found }}</h1><p class="lead">{{ t.not_found_text }}</p><div class="cta c"><a class="btn" href="/vi/san-pham/">{{ t.nav_products }}</a><a class="btn ghost dk" href="/vi/lien-he/">{{ t.nav_contact }}</a></div></div></section>
+{% endblock %}
