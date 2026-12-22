@@ -23,7 +23,7 @@ T = {
     'vi': dict(
         lang_name='Tiếng Việt', other='en', other_label='EN',
         nav_products='Sản phẩm', nav_solutions='Giải pháp', nav_capability='Năng lực',
-        nav_news='Báo giá & Thị trường', nav_stories='Chuyện nhà nông', nav_about='Về TGT',
+        nav_news='Thị trường', nav_stories='Chuyện nhà nông', nav_about='Về TGT',
         nav_contact='Liên hệ', nav_careers='Tuyển dụng', cta_quote='Nhận báo giá',
         tagline='Nhập khẩu & phân phối nông sản', home='Trang chủ',
         all_products='Tất cả sản phẩm', view_all='Xem tất cả', details='Quy cách chi tiết',
@@ -31,7 +31,7 @@ T = {
         latest_posts='Bài viết mới nhất', read_more='Đọc tiếp', specs='Quy cách tham khảo',
         specs_note='Chỉ tiêu tham khảo; thông số chính xác theo phiếu kiểm tra và hợp đồng từng lô.',
         episode='Tập', series='Loạt bài', products_title='Sản phẩm TGT TIMEX cung cấp',
-        news_title='Báo giá & Thị trường nông sản', stories_title='Chuyện nhà nông',
+        news_title='Thị trường & tin tức nông sản', stories_title='Chuyện nhà nông',
         stories_intro='Chuyện kể về hành trình của nông sản, mùa vụ và thời tiết – viết vui, đọc nhẹ, nhưng thông tin là thật.',
         solutions_title='Giải pháp cho từng nhóm khách hàng', not_found='Không tìm thấy trang',
         not_found_text='Trang bạn tìm không còn hoặc đã chuyển. Mời xem sản phẩm hoặc liên hệ với chúng tôi.',
@@ -151,7 +151,7 @@ def main():
               featured=[p for p in products if p.get('featured')],
               fresh=[p for p in products if p['category'] == 'nong-san-tuoi'],
               others=[p for p in products if p['category'] in ('nong-san-kho', 'che-bien', 'xuat-khau', 'tim-nguon')],
-              latest=[b for b in posts if b['category'] in ('thi-truong', 'chuyen-nha-nong')][:3], stories=stories[:3],
+              latest=[b for b in posts if b['category'] in ('thi-truong', 'san-pham-chu-luc')][:3], stories=stories[:3],
               solutions=[b for b in posts if b['category'] == 'giai-phap'])
 
         groups = [(c, [p for p in products if p['category'] == c['key']]) for c in site['product_categories']]
@@ -159,7 +159,7 @@ def main():
         for p in products:
             rel = [q for q in products if q['category'] == p['category'] and q is not p][:3]
             if len(rel) < 3:
-                rel += [q for q in products if q.get('featured') and q is not p and q not in rel][:3 - len(rel)]
+                rel += [q for q in products if q is not p and q not in rel and q['category'] == 'nong-san-tuoi'][:3 - len(rel)]
             write(purl(p), 'product.html', **base, p=p, related=rel,
                   page_alt=alt(f"/vi/san-pham/{p['slug']}/", f"/en/san-pham/{p.get('slug_en') or p['slug']}/"))
 

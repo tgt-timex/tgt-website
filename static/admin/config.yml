@@ -68,6 +68,7 @@ collections:
     sortable_fields: [order, title_vi, category]
     fields:
       - { label: "Tên sản phẩm (tiếng Việt)", name: title_vi, widget: string }
+      - { label: "Tên ngắn (hiện ở trang chủ)", name: short_vi, widget: string, required: false }
       - { label: "Đường dẫn", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', 'Chỉ chữ thường không dấu, số và gạch ngang'] }
       - label: "Nhóm"
         name: category

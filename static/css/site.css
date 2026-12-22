@@ -18,7 +18,7 @@ h1{font-size:clamp(28px,4.2vw,46px);font-weight:800}h2{font-size:clamp(22px,2.6v
 .hd-in{display:flex;align-items:center;gap:20px;height:72px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}.logo b{display:block;font-size:18px;font-weight:800;line-height:1.1}.logo small{display:block;font-size:11.5px;color:var(--muted)}
 .logo.inv{color:#fff}.logo.inv img{background:#fff;border-radius:8px;padding:3px}
-.nav{display:flex;gap:4px;margin-left:auto}.nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:14.5px;padding:8px 10px;border-radius:8px}.nav a:hover{background:var(--bg2);color:var(--navy)}
+.nav{display:flex;gap:2px;margin-left:auto}.nav a{white-space:nowrap;color:var(--text);text-decoration:none;font-weight:600;font-size:14.5px;padding:8px 10px;border-radius:8px}.nav a:hover{background:var(--bg2);color:var(--navy)}
 .hd-r{display:flex;align-items:center;gap:10px}.lang{font-weight:700;font-size:13px;text-decoration:none;border:1px solid var(--line);padding:6px 10px;border-radius:8px}
 .burger{display:none;background:none;border:0;padding:8px;cursor:pointer}.burger span{display:block;width:22px;height:2px;background:var(--navy);margin:5px 0;border-radius:2px}
 .mob-only{display:none}
@@ -83,8 +83,9 @@ h1{font-size:clamp(28px,4.2vw,46px);font-weight:800}h2{font-size:clamp(22px,2.6v
 .zalo-fab,.call-fab{position:fixed;right:18px;z-index:60;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
 .zalo-fab{bottom:20px;background:#0068FF}.call-fab{bottom:84px;background:var(--green)}
 /* responsive */
-@media (max-width:1100px){.nav a{padding:8px 7px;font-size:14px}.logo small{display:none}}
-@media (max-width:960px){
+@media (max-width:1320px){.logo small{display:none}.nav a{padding:8px 8px;font-size:14px}}
+@media (max-width:1180px){.nav a{padding:8px 6px;font-size:13.5px}.desk-only{display:none}}
+@media (max-width:1060px){
  .burger{display:block}.desk-only{display:none}
  .nav{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;flex-direction:column;padding:12px 20px 20px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08)}
  .nav.open{display:flex}.nav a{font-size:16px;padding:12px 8px}.mob-only{display:inline-flex;justify-content:center;margin-top:8px}.nav a.btn{color:#fff}
