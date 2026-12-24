@@ -36,9 +36,9 @@ banners:
   until: '2027-02-21'
 - key: tuyen-dung
   style: green
-  image: /img/site/banner-tuyen-dung.webp
-  alt_vi: Nhân viên văn phòng ký hồ sơ
-  alt_en: Office staff signing documents
+  image: /img/site/banner-tuyen-dung.svg
+  alt_vi: Minh hoạ đội ngũ TGT
+  alt_en: TGT team illustration
   eyebrow_vi: TGT TIMEX tuyển dụng
   eyebrow_en: We are hiring
   title_vi: Cùng TGT phát triển kênh nhập khẩu và phân phối nông sản
