@@ -20,9 +20,9 @@ specs:
   label_en: Packing
   value_en: Mesh bags or cartons, per order
 - label_vi: Giao hàng
-  value: Hà Nội và các tỉnh miền Bắc
+  value: Toàn quốc
   label_en: Delivery
-  value_en: Hanoi and Northern Vietnam
+  value_en: Nationwide
 body_vi: |
   TGT TIMEX cung cấp gừng tươi theo đơn cho khách doanh nghiệp. Vui lòng gửi quy cách, số lượng và lịch giao để nhân viên kinh doanh báo giá theo mùa vụ hiện tại.
 body_en: |
