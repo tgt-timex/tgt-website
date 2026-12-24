@@ -103,11 +103,12 @@ def main():
     products = sorted(load('content/products/*.yml'), key=lambda p: (p.get('order', 99), p['slug']))
     posts = sorted(load('content/posts/*.yml'), key=lambda p: (str(p.get('date', '')), p.get('order', 0)), reverse=True)
     pages = {p['slug']: p for p in load('content/pages/*.yml')}
+    banners = (yaml.safe_load(open(os.path.join(ROOT, 'data/banners.yml'), encoding='utf-8')) or {}).get('banners') or []
 
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')),
                       autoescape=select_autoescape(['html']))
     env.filters['md'] = md
-    env.globals.update(site=site, now=dt.date.today(), pick=pick)
+    env.globals.update(site=site, now=dt.date.today(), pick=pick, banners=banners)
 
     if os.path.exists(DIST):
         shutil.rmtree(DIST)

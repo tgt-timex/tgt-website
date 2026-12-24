@@ -108,3 +108,34 @@ collections:
       - { label: "Về TGT", name: gioi-thieu, file: content/pages/gioi-thieu.yml, fields: &pagefields [{label: "Tiêu đề", name: title_vi, widget: string}, {label: "Đường dẫn", name: slug, widget: hidden}, {label: "Mô tả ngắn", name: summary_vi, widget: text}, {label: "Nội dung", name: body_vi, widget: markdown}, {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}, {label: "Mô tả ngắn (EN)", name: summary_en, widget: text, required: false}, {label: "Nội dung (EN)", name: body_en, widget: markdown, required: false}] }
       - { label: "Năng lực cung ứng", name: nang-luc, file: content/pages/nang-luc.yml, fields: *pagefields }
       - { label: "Tuyển dụng", name: tuyen-dung, file: content/pages/tuyen-dung.yml, fields: *pagefields }
+
+  - name: banners
+    label: Banner trang chủ
+    files:
+      - label: Banner trang chủ (chạy lần lượt)
+        name: banners
+        file: data/banners.yml
+        fields:
+          - label: Danh sách banner
+            name: banners
+            widget: list
+            summary: "{{fields.title_vi}}"
+            fields:
+              - { label: "Mã (không dấu)", name: key, widget: string }
+              - { label: "Màu nền", name: style, widget: select, options: [{ label: "Xanh navy", value: navy }, { label: "Đỏ Tết", value: tet }, { label: "Xanh lá", value: green }] }
+              - { label: "Ảnh nền (ngang, tối thiểu 1440px)", name: image, widget: image }
+              - { label: "Mô tả ảnh", name: alt_vi, widget: string, required: false }
+              - { label: "Dòng nhỏ phía trên", name: eyebrow_vi, widget: string, required: false }
+              - { label: "Tiêu đề", name: title_vi, widget: string }
+              - { label: "Đoạn mô tả", name: lead_vi, widget: text, required: false }
+              - { label: "Chữ trên nút", name: button_vi, widget: string }
+              - { label: "Nút dẫn tới (#bao-gia, tuyen-dung, san-pham/… hoặc https://…)", name: link, widget: string }
+              - { label: "Hiện nút Zalo", name: zalo, widget: boolean, default: true, required: false }
+              - { label: "Các ý ngắn (dấu ✓)", name: points_vi, widget: list, required: false }
+              - { label: "Tự ẩn sau ngày", name: until, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, required: false }
+              - { label: "Dòng nhỏ (EN)", name: eyebrow_en, widget: string, required: false }
+              - { label: "Tiêu đề (EN)", name: title_en, widget: string, required: false }
+              - { label: "Mô tả (EN)", name: lead_en, widget: text, required: false }
+              - { label: "Chữ trên nút (EN)", name: button_en, widget: string, required: false }
+              - { label: "Các ý ngắn (EN)", name: points_en, widget: list, required: false }
+              - { label: "Mô tả ảnh (EN)", name: alt_en, widget: string, required: false }

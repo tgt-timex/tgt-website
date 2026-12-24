@@ -2,24 +2,21 @@
 {% from '_macros.html' import pcard, bcard, quote_block %}
 {% set meta_desc = 'TGT TIMEX nhập khẩu và phân phối đậu tương, vừng, đậu xanh cho cơ sở chế biến, bếp ăn và đại lý tại Hà Nội và miền Bắc. Có hóa đơn VAT, chứng từ kiểm dịch, gửi mẫu trước.' if lang == 'vi' else 'TGT TIMEX imports and distributes soybeans, sesame and mung beans to food processors, kitchens and distributors in Hanoi and Northern Vietnam.' %}
 {% block main %}
-<section class="hero">
-  <img class="hero-bg" src="/img/site/kho-tgt.webp" alt="{{ 'Kho hàng nông sản của TGT TIMEX' if lang=='vi' else 'TGT TIMEX warehouse' }}" fetchpriority="high">
-  <div class="wrap hero-in">
-    {% if lang == 'vi' %}
-    <span class="eyebrow">Nhập khẩu · Kho bãi · Giao hàng tận nơi</span>
-    <h1>Nông sản hạt nhập khẩu cho cơ sở chế biến và đại lý</h1>
-    <p class="lead">Đậu tương, vừng, đậu xanh nhập theo container, có hóa đơn VAT và chứng từ kiểm dịch từng lô. Gửi mẫu trước khi ký, giao từ vài tạ đến nguyên container tại Hà Nội và miền Bắc.</p>
-    {% else %}
-    <span class="eyebrow">Import · Warehousing · Delivery</span>
-    <h1>Imported seeds and beans for food processors and distributors</h1>
-    <p class="lead">Soybeans, sesame and mung beans imported by container, with VAT invoice and phytosanitary documents for every lot. Samples before contract; delivery from a few hundred kilograms to full containers.</p>
-    {% endif %}
-    <div class="cta"><a class="btn" href="#bao-gia">{{ t.cta_quote }}</a><a class="btn ghost" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a></div>
-    <ul class="trust">
-      {% if lang == 'vi' %}<li>Hóa đơn VAT</li><li>Kiểm dịch, C/O từng lô</li><li>Non-GMO có chứng nhận</li><li>Gửi mẫu trước</li>
-      {% else %}<li>VAT invoice</li><li>Phytosanitary &amp; C/O</li><li>Certified non-GMO</li><li>Samples first</li>{% endif %}
-    </ul>
+<section class="hero-slider" aria-roledescription="carousel" aria-label="{{ 'Banner' }}">
+{% for s in banners if not s.until or s.until|string >= now.isoformat() %}
+  {% set link = s.link if s.link.startswith('#') or s.link.startswith('http') else P ~ '/' ~ s.link.strip('/') ~ '/' %}
+  <div class="hero slide slide-{{ s.style or 'navy' }}{{ ' on' if loop.first }}" {% if s.until %}data-until="{{ s.until }}"{% endif %} role="group" aria-roledescription="slide" aria-label="{{ loop.index }} / {{ loop.length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+    <img class="hero-bg" src="{{ s.image }}" alt="{{ s['alt_' ~ lang] or s.alt_vi }}" {{ 'fetchpriority="high"' if loop.first else 'loading="lazy"' }}>
+    <div class="wrap hero-in">
+      <span class="eyebrow">{{ s['eyebrow_' ~ lang] or s.eyebrow_vi }}</span>
+      {% if loop.first %}<h1>{{ s['title_' ~ lang] or s.title_vi }}</h1>{% else %}<h2 class="h1">{{ s['title_' ~ lang] or s.title_vi }}</h2>{% endif %}
+      <p class="lead">{{ s['lead_' ~ lang] or s.lead_vi }}</p>
+      <div class="cta"><a class="btn {{ 'btn-gold' if s.style == 'tet' }}" href="{{ link }}">{{ s['button_' ~ lang] or s.button_vi }}</a>{% if s.zalo %}<a class="btn ghost" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a>{% endif %}</div>
+      {% set pts = s['points_' ~ lang] or s.points_vi %}{% if pts %}<ul class="trust">{% for x in pts %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+    </div>
   </div>
+{% endfor %}
+  <div class="hs-nav"><button class="hs-prev" aria-label="{{ 'Banner trước' if lang=='vi' else 'Previous' }}">‹</button><div class="hs-dots"></div><button class="hs-next" aria-label="{{ 'Banner sau' if lang=='vi' else 'Next' }}">›</button></div>
 </section>
 
 <section class="sec">

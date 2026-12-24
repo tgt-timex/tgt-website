@@ -1,0 +1,53 @@
+# Banner trang chủ (chạy lần lượt). Sửa trong /admin → Banner trang chủ.
+# style: navy | tet | green  ·  until: ngày tự ẩn banner (YYYY-MM-DD), để trống = luôn hiện
+banners:
+- key: kho
+  style: navy
+  image: /img/site/kho-tgt.webp
+  alt_vi: Kho hàng nông sản của TGT TIMEX
+  alt_en: TGT TIMEX warehouse
+  eyebrow_vi: Nhập khẩu · Kho bãi · Giao hàng tận nơi
+  eyebrow_en: Import · Warehousing · Delivery
+  title_vi: Nông sản hạt nhập khẩu cho cơ sở chế biến và đại lý
+  title_en: Imported seeds and beans for food processors and distributors
+  lead_vi: Đậu tương, vừng, đậu xanh nhập theo container, có hóa đơn VAT và chứng từ kiểm dịch từng lô. Gửi mẫu trước khi ký, giao từ vài tạ đến nguyên container tại Hà Nội và miền Bắc.
+  lead_en: Soybeans, sesame and mung beans imported by container, with VAT invoice and phytosanitary documents for every lot. Samples before contract; delivery from a few hundred kilograms to full containers.
+  button_vi: Nhận báo giá
+  button_en: Get a quote
+  link: '#bao-gia'
+  zalo: true
+  points_vi: [Hóa đơn VAT, Kiểm dịch, C/O từng lô, Non-GMO có chứng nhận, Gửi mẫu trước]
+  points_en: [VAT invoice, Phytosanitary & C/O, Certified non-GMO, Samples first]
+- key: tet
+  style: tet
+  image: /img/site/banner-tet.svg
+  alt_vi: Hoa mai và đèn lồng ngày Tết
+  alt_en: Apricot blossoms and lanterns for Tết
+  eyebrow_vi: Xuân Đinh Mùi 2027
+  eyebrow_en: Lunar New Year 2027
+  title_vi: TGT TIMEX kính chúc Quý khách hàng, đối tác một năm mới An khang – Thịnh vượng
+  title_en: TGT TIMEX wishes our customers and partners a prosperous Year of the Goat
+  lead_vi: Cảm ơn Quý khách đã đồng hành cùng TGT trong năm qua. Mùa Tết này, chúng tôi tiếp tục cung ứng đậu xanh, vừng, đậu tương cho xưởng bánh chưng, bánh kẹo và bếp ăn; xin Quý khách chốt đơn sớm để kịp giao trước Tết.
+  lead_en: Thank you for working with TGT this year. Through the Tết season we keep supplying mung beans, sesame and soybeans to bakeries, confectioners and kitchens. Please place orders early to receive goods before the holiday.
+  button_vi: Đặt hàng Tết
+  button_en: Order for Tết
+  link: '#bao-gia'
+  zalo: true
+  until: '2027-02-21'
+- key: tuyen-dung
+  style: green
+  image: /img/site/banner-tuyen-dung.webp
+  alt_vi: Nhân viên văn phòng ký hồ sơ
+  alt_en: Office staff signing documents
+  eyebrow_vi: TGT TIMEX tuyển dụng
+  eyebrow_en: We are hiring
+  title_vi: Cùng TGT phát triển kênh nhập khẩu và phân phối nông sản
+  title_en: Grow with TGT in agricultural import and distribution
+  lead_vi: Đang tuyển Nhân viên kinh doanh nông sản B2B, Chuyên viên mua hàng, Sales Admin và Kế toán doanh nghiệp XNK tại Hà Nội. Thu nhập 12–30 triệu đồng, thưởng theo kết quả.
+  lead_en: Open roles in Hanoi — B2B sales, purchasing and sourcing, sales admin and import-export accountant. Pay VND 12–30 million per month plus performance bonus.
+  button_vi: Xem vị trí tuyển dụng
+  button_en: See open roles
+  link: tuyen-dung
+  zalo: false
+  points_vi: [Gửi CV về tgttimex@gmail.com, Phản hồi trong 2–3 ngày làm việc]
+  points_en: [Send your CV to tgttimex@gmail.com, Reply within 2–3 working days]
