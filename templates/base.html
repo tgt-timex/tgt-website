@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/site.css?v={{ asset_v }}">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"{{ site.company_vi }}","alternateName":"{{ site.brand }}","url":"{{ site.site_url }}","logo":"{{ site.site_url }}/img/site/logo-tgt.png","telephone":"+84{{ site.phone[1:] }}","email":"{{ site.email }}","taxID":"{{ site.tax_code }}","address":{"@type":"PostalAddress","streetAddress":"{{ site.address_vi }}","addressCountry":"VN"}}</script>
 {% block head %}{% endblock %}
 </head>
@@ -73,6 +73,6 @@
 </footer>
 <a class="zalo-fab" href="{{ site.zalo }}" target="_blank" rel="noopener" aria-label="Zalo {{ site.phone_display }}"><svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><path fill="#fff" d="M24 6C13 6 4 13.6 4 23c0 5.3 2.9 10 7.4 13.1L10 42l6.6-3.4c2.3.7 4.8 1.1 7.4 1.1 11 0 20-7.6 20-17S35 6 24 6z"/><text x="24" y="27.5" text-anchor="middle" font-family="Arial" font-weight="700" font-size="11" fill="#0068FF">Zalo</text></svg></a>
 <a class="call-fab" href="tel:{{ site.phone }}" aria-label="{{ site.phone_display }}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></a>
-<script src="/js/site.js" defer></script>
+<script src="/js/site.js?v={{ asset_v }}" defer></script>
 </body>
 </html>

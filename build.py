@@ -110,7 +110,9 @@ def main():
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')),
                       autoescape=select_autoescape(['html']))
     env.filters['md'] = md
-    env.globals.update(site=site, now=dt.date.today(), pick=pick, banners=banners)
+    import hashlib
+    asset_v = hashlib.md5((open(os.path.join(ROOT,'static/css/site.css'),'rb').read()+open(os.path.join(ROOT,'static/js/site.js'),'rb').read())).hexdigest()[:8]
+    env.globals.update(asset_v=asset_v, site=site, now=dt.date.today(), pick=pick, banners=banners)
 
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
