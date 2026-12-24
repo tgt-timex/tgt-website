@@ -116,3 +116,21 @@ h1{font-size:clamp(28px,4.2vw,46px);font-weight:800}h2{font-size:clamp(22px,2.6v
 .hs-dots button.on{width:28px;background:#fff}
 .hero-slider .hero-in{padding-bottom:90px}
 @media (max-width:640px){.slide-tet:after{background:linear-gradient(180deg,rgba(90,6,10,.7),rgba(90,6,10,.92))}.slide-tet .hero-bg{object-position:80% 0}}
+
+/* quote block – compact */
+.quote{padding:56px 0}.q-g{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:40px;align-items:center}
+.q-l h2{margin-bottom:.35em}.q-l>p{margin:0 0 18px}
+.q-steps{list-style:none;counter-reset:q;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.q-steps li{counter-increment:q;display:flex;gap:12px;align-items:flex-start;color:#E2E9F5;font-size:15px;line-height:1.45}
+.q-steps li:before{content:counter(q);flex:0 0 26px;height:26px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.q-contact{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}.q-contact a{margin:0}
+.qf{padding:24px 26px}
+.fg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;margin-bottom:16px}
+.fg3 .span2{grid-column:span 2}
+.qf label{gap:5px;font-size:13.5px}
+.qf input,.qf select,.qf textarea{padding:9px 11px;font-size:14.5px}.qf input,.qf select{height:42px}
+.q-l h2{font-size:clamp(24px,2.3vw,30px)}
+.qf textarea{min-height:42px;resize:vertical}
+.qf-foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.qf-foot .small{font-size:13px}
+@media (max-width:1060px){.fg3{grid-template-columns:1fr 1fr}.q-g{grid-template-columns:1fr;gap:28px;align-items:start}}
+@media (max-width:640px){.fg3{grid-template-columns:1fr}.fg3 .span2{grid-column:auto}.quote{padding:44px 0}}

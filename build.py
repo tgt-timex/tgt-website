@@ -46,7 +46,8 @@ T = {
         f_send='Gửi yêu cầu báo giá', f_required='bắt buộc',
         f_types=['Cơ sở chế biến', 'Bếp ăn / nhà hàng', 'Đại lý / chợ đầu mối', 'Siêu thị / bán lẻ', 'Doanh nghiệp XNK', 'Khác'],
         f_times=['Trong tuần', 'Trong tháng', 'Hợp đồng dài hạn', 'Đang tham khảo giá'],
-        f_other='Khác', footer_products='Sản phẩm', footer_company='Công ty', tax='Mã số thuế',
+        f_other='Khác', f_note='* bắt buộc. Thông tin chỉ dùng để báo giá.',
+        q_steps=['Gửi nhu cầu qua form hoặc Zalo', 'Nhân viên kinh doanh gọi lại xác nhận quy cách, số lượng', 'Gửi mẫu nếu cần, báo giá kèm hóa đơn VAT và lịch giao'], footer_products='Sản phẩm', footer_company='Công ty', tax='Mã số thuế',
     ),
     'en': dict(
         lang_name='English', other='vi', other_label='VI',
@@ -74,7 +75,8 @@ T = {
         f_send='Send request', f_required='required',
         f_types=['Food processor', 'Kitchen / restaurant', 'Distributor / wholesale market', 'Supermarket / retail', 'Import-export company', 'Other'],
         f_times=['This week', 'This month', 'Long-term contract', 'Just checking prices'],
-        f_other='Other', footer_products='Products', footer_company='Company', tax='Tax code',
+        f_other='Other', f_note='* required. Used only to prepare your quote.',
+        q_steps=['Send your request by form or Zalo', 'Our sales team calls back to confirm specs and volume', 'Samples if needed, then a quote with VAT invoice and delivery plan'], footer_products='Products', footer_company='Company', tax='Tax code',
     ),
 }
 

@@ -15,20 +15,21 @@
   <input type="hidden" name="form-name" value="bao-gia">
   <input type="hidden" name="language" value="{{ lang }}">
   <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-  <div class="fg2">
+  <div class="fg3">
     <label>{{ t.f_name }} *<input name="name" required autocomplete="name"></label>
     <label>{{ t.f_phone }} *<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9 +().-]{8,}"></label>
-    <label>{{ t.f_company }}<input name="company" autocomplete="organization"></label>
     <label>{{ t.f_email }}<input name="email" type="email" autocomplete="email"></label>
+    <label>{{ t.f_company }}<input name="company" autocomplete="organization"></label>
     <label>{{ t.f_product }} *<select name="product" required>
       <option value="">—</option>
-      {% for p in products %}<option {{ 'selected' if product and p.slug == product.slug }}>{{ pick(p,'title',lang) }}</option>{% endfor %}
+      {% for p in products %}<option {{ 'selected' if product and p.slug == product.slug }}>{{ (p.short_vi if lang=='vi' and p.short_vi else pick(p,'title',lang)) }}</option>{% endfor %}
       <option>{{ t.f_other }}</option></select></label>
     <label>{{ t.f_type }}<select name="customer_type"><option value="">—</option>{% for x in t.f_types %}<option>{{ x }}</option>{% endfor %}</select></label>
     <label>{{ t.f_time }}<select name="timeline"><option value="">—</option>{% for x in t.f_times %}<option>{{ x }}</option>{% endfor %}</select></label>
-    <label class="span2">{{ t.f_msg }}<textarea name="message" rows="3" placeholder="{{ t.f_msg_ph }}"></textarea></label>
+    <label class="span2">{{ t.f_msg }}<textarea name="message" rows="2" placeholder="{{ t.f_msg_ph }}"></textarea></label>
   </div>
-  <button class="btn" type="submit">{{ t.f_send }}</button>
+  <div class="qf-foot">
+  <button class="btn" type="submit">{{ t.f_send }}</button><span class="small">{{ t.f_note }}</span></div>
 </form>
 {%- endmacro %}
 {% macro quote_block(t, lang, P, products, site, product=None) -%}
@@ -37,8 +38,11 @@
     <div class="q-l">
       <h2>{{ t.form_title }}</h2>
       <p>{{ t.form_intro }}</p>
-      <a class="zbtn" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a>
-      <a class="pbtn" href="tel:{{ site.phone }}">☎ {{ site.phone_display }}</a>
+      <ol class="q-steps">{% for s in t.q_steps %}<li>{{ s }}</li>{% endfor %}</ol>
+      <div class="q-contact">
+        <a class="zbtn" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a>
+        <a class="pbtn" href="tel:{{ site.phone }}">☎ {{ site.phone_display }}</a>
+      </div>
       <p class="small">Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </div>
     {{ quote_form(t, lang, P, products, product) }}
