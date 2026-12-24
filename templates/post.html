@@ -9,12 +9,12 @@
 <article class="sec post {{ 'is-story' if b.category == 'chuyen-nha-nong' }}">
   <div class="wrap narrow">
     <nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / <a href="{{ listurl }}">{{ pcat_name[b.category] }}</a></nav>
-    {% if b.series %}<span class="tag tag-story">{{ b.series }} · {{ t.episode }} {{ b.episode }}</span>{% else %}<span class="tag">{{ pcat_name[b.category] }}</span>{% endif %}
+    {% if b.series %}<span class="tag tag-story">{{ b['series_' ~ lang] or b.series }} · {{ t.episode }} {{ b.episode }}</span>{% else %}<span class="tag">{{ pcat_name[b.category] }}</span>{% endif %}
     <h1>{{ pick(b,'title',lang) }}</h1>
     <p class="meta">{{ b.date }} · {{ site.brand }}</p>
     <img class="post-img" src="{{ b.image }}" alt="{{ pick(b,'title',lang) }}" width="760" height="507">
     <div class="prose">{{ pick(b,'body',lang)|md|safe }}</div>
-    {% if lang == 'en' and t.en_note %}<p class="small"><a href="/vi/tin-tuc/{{ b.slug }}/">{{ t.en_note }}</a></p>{% endif %}
+    {% if lang == 'en' and t.en_note and (b.body_en or '')|length < 400 %}<p class="small"><a href="/vi/tin-tuc/{{ b.slug }}/">{{ t.en_note }}</a></p>{% endif %}
     {% if next_ep %}<a class="next-ep" href="{{ burl(next_ep) }}">{{ t.episode }} {{ next_ep.episode }}: {{ pick(next_ep,'title',lang).split(': ',1)[-1] }} →</a>{% endif %}
   </div>
 </article>

@@ -13,16 +13,27 @@ summary_en: High-oil cleaned sesame seeds for oil and food manufacturing.
 specs:
 - label_vi: Chủng loại
   value: Vừng đen / Vừng trắng / Vừng vàng
+  label_en: Types
+  value_en: Black / white / yellow sesame
 - label_vi: Độ tinh khiết
   value: ≥ 99.0% (Lọc sạch cát bụi)
+  label_en: Purity
+  value_en: ≥ 99.0% (cleaned of sand and dust)
 - label_vi: Hàm lượng dầu
   value: ≥ 48% – 52%
+  label_en: Oil content
 - label_vi: Độ ẩm
   value: '≤ 8.0% | Tạp chất: ≤ 0.5%'
+  label_en: Moisture
+  value_en: '≤ 8.0% | Foreign matter: ≤ 0.5%'
 - label_vi: Đóng gói
   value: Bao PP / Kraft 25kg, 50kg
+  label_en: Packing
+  value_en: PP / kraft bags, 25 kg or 50 kg
 - label_vi: Đặt hàng tối thiểu
   value: 1 Tấn
+  label_en: Minimum order
+  value_en: 1 tonne
 body_vi: ''
 body_en: 'Purity >= 99%, Moisture <= 8%.
 

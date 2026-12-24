@@ -13,16 +13,27 @@ summary_en: Premium mung beans available in whole and split forms.
 specs:
 - label_vi: Quy cách phân loại
   value: Nguyên hạt / Tách vỏ / Vỡ đôi còn vỏ
+  label_en: Grading
+  value_en: Whole / split peeled / split with husk
 - label_vi: Độ ẩm tiêu chuẩn
   value: ≤ 12.5%
+  label_en: Moisture
 - label_vi: Tỷ lệ hạt lép / sâu
   value: '≤ 0.5% | Tạp chất: ≤ 0.2%'
+  label_en: Shrivelled / insect-damaged
+  value_en: '≤ 0.5% | Foreign matter: ≤ 0.2%'
 - label_vi: Mục đích sử dụng
   value: Xưởng bánh kẹo, giá đỗ, bột dinh dưỡng, bếp ăn
+  label_en: Typical uses
+  value_en: Confectionery, bean sprouts, cereal powders, kitchens
 - label_vi: Đóng gói
   value: Bao PP dệt 25kg, 50kg có lót PE chống ẩm
+  label_en: Packing
+  value_en: Woven PP bags 25 / 50 kg with PE liner
 - label_vi: Đặt hàng tối thiểu
   value: 2 Tấn
+  label_en: Minimum order
+  value_en: 2 tonnes
 body_vi: ''
 body_en: 'Whole, split-peeled, split-with-husk.
 

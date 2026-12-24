@@ -48,6 +48,7 @@ collections:
       - { label: "Tóm tắt (tiếng Việt, 1–2 câu)", name: summary_vi, widget: text }
       - { label: "Nội dung (tiếng Việt)", name: body_vi, widget: markdown }
       - { label: "Loạt bài (nếu là chuyện kể nhiều tập)", name: series, widget: string, required: false }
+      - { label: "Tên loạt bài (tiếng Anh)", name: series_en, widget: string, required: false }
       - { label: "Tập số", name: episode, widget: number, required: false, value_type: int }
       - { label: "Tiêu đề (tiếng Anh)", name: title_en, widget: string, required: false }
       - { label: "Đường dẫn tiếng Anh", name: slug_en, widget: string, required: false }
@@ -93,6 +94,7 @@ collections:
           - { label: "Chỉ tiêu", name: label_vi, widget: string }
           - { label: "Giá trị", name: value, widget: string }
           - { label: "Chỉ tiêu (tiếng Anh)", name: label_en, widget: string, required: false }
+          - { label: "Giá trị (tiếng Anh)", name: value_en, widget: string, required: false }
       - { label: "Mô tả chi tiết (tiếng Việt)", name: body_vi, widget: markdown, required: false }
       - { label: "Tên (tiếng Anh)", name: title_en, widget: string, required: false }
       - { label: "Đường dẫn tiếng Anh", name: slug_en, widget: string, required: false }

@@ -14,14 +14,24 @@ summary_en: Skin-on seasoned wedges for pubs, bars and restaurants.
 specs:
 - label_vi: Quy cách
   value: Múi cau 8 phần giữ vỏ tẩm gia vị / Khoai tây nghiền
+  label_en: Specification
+  value_en: Skin-on seasoned 8-cut wedges / mashed potato
 - label_vi: Đóng gói
   value: Túi 2.5kg x 4 túi / Thùng carton (10kg)
+  label_en: Packing
+  value_en: 4 × 2.5 kg bags per 10 kg carton
 - label_vi: Bảo quản
   value: -18°C đông lạnh sâu
+  label_en: Storage
+  value_en: -18°C deep frozen
 - label_vi: Chế biến nhanh
   value: Chiên 3.5 – 4 phút ở 175°C
+  label_en: Cooking
+  value_en: Fry 3.5 – 4 min at 175°C
 - label_vi: Chứng nhận
   value: Nhà sản xuất đạt HACCP, ISO 22000, BRC Food
+  label_en: Certification
+  value_en: Manufacturer certified HACCP, ISO 22000, BRC Food
 body_vi: ''
 body_en: 'Seasoned wedges 10kg/carton.
 

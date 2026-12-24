@@ -14,14 +14,24 @@ summary_en: Premium Belgian/Dutch frozen fries for restaurant chains.
 specs:
 - label_vi: Quy cách cắt sợi
   value: 7mm / 9mm / 10mm (Cắt thẳng và cắt sóng)
+  label_en: Cut sizes
+  value_en: 7 / 9 / 10 mm (straight and crinkle cut)
 - label_vi: Đóng gói
   value: Túi 2.5kg x 4 túi/Thùng (10kg/Thùng)
+  label_en: Packing
+  value_en: 4 × 2.5 kg bags per 10 kg carton
 - label_vi: Nhiệt độ bảo quản
   value: -18°C đông lạnh sâu
+  label_en: Storage temperature
+  value_en: -18°C deep frozen
 - label_vi: Hạn sử dụng
   value: 24 tháng kể từ ngày sản xuất
+  label_en: Shelf life
+  value_en: 24 months from production
 - label_vi: Đặt hàng tối thiểu
   value: 50 Thùng (giao bằng xe lạnh đối tác)
+  label_en: Minimum order
+  value_en: 50 cartons (partner refrigerated trucks)
 body_vi: ''
 body_en: 'Size 7mm/9mm/10mm, 2.5kg x 4 bags/carton.
 

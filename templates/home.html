@@ -55,7 +55,7 @@
 <section class="sec">
   <div class="wrap">
     <div class="sh"><div><span class="eyebrow dk">{{ t.nav_solutions }}</span><h2>{{ 'Chúng tôi cung ứng cho' if lang=='vi' else 'Who we supply' }}</h2></div><a class="lnk" href="{{ P }}/giai-phap/">{{ t.view_all }} →</a></div>
-    <div class="g3 seg">{% for b in solutions[:6] %}<a class="segc" href="{{ burl(b) }}"><h3>{{ pick(b,'title',lang)|replace('2. ','') }}</h3><p>{{ pick(b,'summary',lang)|truncate(110, True, '…') }}</p></a>{% endfor %}</div>
+    <div class="g3 seg">{% for b in solutions[:6] %}<a class="segc" href="{{ burl(b) }}"><h3>{{ pick(b,'title',lang) }}</h3><p>{{ pick(b,'summary',lang)|truncate(110, True, '…') }}</p></a>{% endfor %}</div>
   </div>
 </section>
 

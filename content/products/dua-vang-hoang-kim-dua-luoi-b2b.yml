@@ -14,16 +14,26 @@ summary_en: High-brix sweet melons for supermarkets and HORECA.
 specs:
 - label_vi: Trọng lượng quả
   value: 1.2kg – 2.2kg / quả
+  label_en: Fruit weight
+  value_en: 1.2 – 2.2 kg per fruit
 - label_vi: Độ ngọt tiêu chuẩn
   value: ≥ 13° – 15° Brix
+  label_en: Sweetness
 - label_vi: Đóng gói
   value: Thùng carton 5 lớp 10–15kg có lót xốp
+  label_en: Packing
+  value_en: 5-ply cartons 10–15 kg with foam liners
 - label_vi: Bảo quản
   value: 8°C – 12°C
+  label_en: Storage
 - label_vi: Chứng nhận
   value: VietGAP, GlobalGAP (của vùng trồng, nhà sản xuất); mã QR truy xuất
+  label_en: Certification
+  value_en: VietGAP / GlobalGAP of the grower; QR traceability
 - label_vi: Giao hàng
   value: Xe lạnh đối tác giao tận kho siêu thị và đại lý
+  label_en: Delivery
+  value_en: Partner refrigerated trucks to stores and distributors
 body_vi: ''
 body_en: 'Weight 1.2-2.2kg/fruit, 10-15kg carton.
 

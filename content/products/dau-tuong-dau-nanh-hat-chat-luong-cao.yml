@@ -13,14 +13,22 @@ summary_en: High-protein soybeans for tofu and soy milk processing.
 specs:
 - label_vi: Đạm protein
   value: ≥ 36.0% – 38.0%
+  label_en: Protein
 - label_vi: Hàm lượng dầu
   value: ≥ 18.0%
+  label_en: Oil content
 - label_vi: Độ ẩm
   value: '≤ 13.0% | Hạt vỡ / hỏng: ≤ 2.0%'
+  label_en: Moisture
+  value_en: '≤ 13.0% | Broken / damaged: ≤ 2.0%'
 - label_vi: Đóng gói
   value: Bao 25kg / 50kg / Bao Jumbo 1 Tấn
+  label_en: Packing
+  value_en: 25 kg / 50 kg bags / 1 t jumbo bags
 - label_vi: Đặt hàng tối thiểu
   value: 3 Tấn / 1 Container
+  label_en: Minimum order
+  value_en: 3 tonnes / 1 container
 body_vi: ''
 body_en: 'Protein >= 36-38%, Moisture <= 13%.
 

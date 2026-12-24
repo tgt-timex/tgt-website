@@ -14,12 +14,20 @@ summary_en: Certified Vietnamese agricultural exports for global markets.
 specs:
 - label_vi: Thị trường mục tiêu
   value: Châu Á, Trung Đông, Châu Âu, Mỹ
+  label_en: Target markets
+  value_en: Asia, Middle East, Europe, USA
 - label_vi: Chứng từ xuất khẩu
   value: Phytosanitary, CO Form E/AK/AJ/EUR1, Test Report
+  label_en: Export documents
+  value_en: Phytosanitary, C/O Form E/AK/AJ/EUR1, test report
 - label_vi: Quy cách đóng gói
   value: Thùng carton in thương hiệu / Bao lưới trên Pallet
+  label_en: Packing
+  value_en: Branded cartons / mesh bags on pallets
 - label_vi: Điều kiện giao hàng
   value: FOB Hải Phòng / Cát Lái, CIF Cảng đến
+  label_en: Delivery terms
+  value_en: FOB Hai Phong / Cat Lai, CIF destination port
 body_vi: ''
 body_en: 'FOB VN Ports, CIF destination ports.
 

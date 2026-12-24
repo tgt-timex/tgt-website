@@ -14,14 +14,23 @@ summary_en: Plump garlic cloves with high pungency and dry skin.
 specs:
 - label_vi: Kích cỡ củ
   value: 4.5cm / 5.0cm / 5.5cm / 6.0cm+
+  label_en: Bulb size
 - label_vi: Đóng gói
   value: Thùng carton 10kg / Túi lưới 10kg, 20kg
+  label_en: Packing
+  value_en: 10 kg cartons / 10 or 20 kg mesh bags
 - label_vi: Bảo quản
   value: -1°C – 1°C (Kho lạnh khô)
+  label_en: Storage
+  value_en: -1°C – 1°C (dry cold store)
 - label_vi: Chứng nhận
   value: Kiểm dịch thực vật Phytosanitary, VAT
+  label_en: Certification
+  value_en: Phytosanitary certificate, VAT invoice
 - label_vi: Đặt hàng tối thiểu
   value: 2 Tấn / 1 Container (28 Tấn)
+  label_en: Minimum order
+  value_en: 2 tonnes / 1 container (28 t)
 body_vi: ''
 body_en: 'Size 4.5-6.0cm+, 10kg carton / mesh bag.
 

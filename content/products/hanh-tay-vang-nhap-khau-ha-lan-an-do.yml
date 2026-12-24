@@ -14,16 +14,27 @@ summary_en: Crisp yellow onions for industrial kitchens and seasoning processors
 specs:
 - label_vi: Đường kính củ
   value: Size 6cm – 9cm
+  label_en: Bulb diameter
 - label_vi: Độ ẩm vỏ
   value: ≤ 12% (Vỏ khô giòn, sạch rễ)
+  label_en: Skin moisture
+  value_en: ≤ 12% (dry skin, roots trimmed)
 - label_vi: Đóng gói
   value: Túi lưới 10kg / 20kg / 25kg
+  label_en: Packing
+  value_en: Mesh bags 10 / 20 / 25 kg
 - label_vi: Bảo quản
   value: 0°C – 4°C, Độ ẩm 65%
+  label_en: Storage
+  value_en: 0°C – 4°C, 65% humidity
 - label_vi: Đặt hàng tối thiểu
   value: 3 Tấn / 1 Container
+  label_en: Minimum order
+  value_en: 3 tonnes / 1 container
 - label_vi: Chứng từ
   value: Phytosanitary, CO, Hóa đơn VAT
+  label_en: Documents
+  value_en: Phytosanitary, C/O, VAT invoice
 body_vi: ''
 body_en: 'Size 6-9cm, mesh bag 10-25kg.
 

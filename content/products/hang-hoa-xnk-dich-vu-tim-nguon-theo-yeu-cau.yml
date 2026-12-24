@@ -14,14 +14,24 @@ summary_en: Complete sourcing and procurement from international markets.
 specs:
 - label_vi: Nguồn tìm kiếm
   value: Bỉ, Hà Lan, Ấn Độ, Trung Quốc, Myanmar và Quốc tế
+  label_en: Sourcing origins
+  value_en: Belgium, Netherlands, India, China, Myanmar and others
 - label_vi: Phạm vi mặt hàng
   value: Nông sản tươi, nông sản khô, củ quả, đông lạnh
+  label_en: Product range
+  value_en: Fresh, dried, root vegetables, frozen
 - label_vi: Tiêu chuẩn đáp ứng
   value: 'Theo yêu cầu khách hàng: nhà sản xuất đạt HACCP, ISO 22000, GlobalGAP, VietGAP, Organic'
+  label_en: Standards
+  value_en: 'As required: HACCP, ISO 22000, GlobalGAP, VietGAP or organic producers'
 - label_vi: Quy trình hợp tác
   value: Báo giá → Gửi mẫu test → Kiểm định → Hợp đồng
+  label_en: How we work
+  value_en: Quote → samples → inspection → contract
 - label_vi: Điều kiện giao nhận
   value: FOB, CIF, CFR, DDP tận kho khách hàng
+  label_en: Delivery terms
+  value_en: FOB, CIF, CFR, DDP to your warehouse
 body_vi: ''
 body_en: 'Sourcing from EU, India, China, Myanmar.
 

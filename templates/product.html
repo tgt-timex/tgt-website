@@ -16,7 +16,7 @@
         <p class="lead">{{ pick(p,'summary',lang) }}</p>
         {% if p.specs %}
         <h2 class="h3">{{ t.specs }}</h2>
-        <table class="spec">{% for s in p.specs %}<tr><th>{{ s['label_' ~ lang] or s.label_vi }}</th><td>{{ s.value }}</td></tr>{% endfor %}</table>
+        <table class="spec">{% for s in p.specs %}<tr><th>{{ s['label_' ~ lang] or s.label_vi }}</th><td>{{ s['value_' ~ lang] or s.value }}</td></tr>{% endfor %}</table>
         <p class="small">{{ t.specs_note }}</p>
         {% endif %}
         <div class="cta"><a class="btn" href="#bao-gia">{{ t.cta_quote }}</a><a class="btn ghost dk" href="{{ site.zalo }}" target="_blank" rel="noopener">Zalo {{ site.phone_display }}</a></div>
@@ -24,7 +24,7 @@
     </div>
     {% set body = pick(p,'body',lang) %}
     {% if body %}<article class="prose">{{ body|md|safe }}</article>{% endif %}
-    {% if lang == 'en' and t.en_note %}<p class="small">{{ t.en_note }}</p>{% endif %}
+    {% if lang == 'en' and t.en_note and (p.body_en or '')|length < 400 %}<p class="small">{{ t.en_note }}</p>{% endif %}
   </div>
 </section>
 {% if related %}<section class="sec alt"><div class="wrap"><h2>{{ t.related_products }}</h2><div class="g3">{% for q in related %}{{ pcard(q, lang, purl, cat_name, t) }}{% endfor %}</div></div></section>{% endif %}

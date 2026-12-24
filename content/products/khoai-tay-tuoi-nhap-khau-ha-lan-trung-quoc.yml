@@ -14,17 +14,29 @@ summary_en: High dry-matter fresh potatoes for chip factories and wholesale.
 specs:
 - label_vi: Kích cỡ củ
   value: 45–55mm / 55–65mm / 65–75mm
+  label_en: Bulb size
 - label_vi: Độ khô tiêu chuẩn
   value: ≥ 20% (Chuẩn nhà máy chế biến)
+  label_en: Dry matter
+  value_en: ≥ 20% (processing grade)
 - label_vi: Tỷ lệ củ lỗi / dập
   value: ≤ 0.5%
+  label_en: Defects / bruising
 - label_vi: Đóng gói
   value: Bao lưới 10kg, 20kg hoặc Bao Jumbo 1 Tấn
+  label_en: Packing
+  value_en: Mesh bags 10 / 20 kg or 1 t jumbo bags
 - label_vi: Bảo quản
   value: 4°C - 8°C (kho lạnh đối tác)
+  label_en: Storage
+  value_en: 4°C – 8°C (partner cold store)
 - label_vi: Đặt hàng tối thiểu
   value: 5 Tấn (Nội địa) / 1 Container 40ft
+  label_en: Minimum order
+  value_en: 5 tonnes (domestic) / 1 × 40ft container
 - label_vi: Chứng từ kèm theo
   value: Phytosanitary, VietGAP, CQ, VAT
+  label_en: Documents supplied
+  value_en: Phytosanitary, VietGAP, C/Q, VAT invoice
 body_vi: ''
 body_en: ''

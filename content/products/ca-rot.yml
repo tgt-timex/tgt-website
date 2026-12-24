@@ -11,12 +11,18 @@ image: /img/products/ca-rot.webp
 summary_vi: Cà rốt tươi cho bếp ăn công nghiệp, nhà hàng, siêu thị và đại lý. Quy cách và nguồn hàng theo mùa vụ, báo giá theo từng đợt.
 summary_en: Fresh carrots for industrial kitchens, restaurants, supermarkets and wholesalers. Specs and origin depend on the season; quoted per lot.
 specs:
-  - label_vi: Quy cách
-    value: Theo yêu cầu của khách (cỡ củ, đã rửa hoặc chưa rửa)
-  - label_vi: Đóng gói
-    value: Bao lưới hoặc thùng carton theo đơn
-  - label_vi: Giao hàng
-    value: Hà Nội và các tỉnh miền Bắc
+- label_vi: Quy cách
+  value: Theo yêu cầu của khách (cỡ củ, đã rửa hoặc chưa rửa)
+  label_en: Specification
+  value_en: To your specs (size, washed or unwashed)
+- label_vi: Đóng gói
+  value: Bao lưới hoặc thùng carton theo đơn
+  label_en: Packing
+  value_en: Mesh bags or cartons, per order
+- label_vi: Giao hàng
+  value: Hà Nội và các tỉnh miền Bắc
+  label_en: Delivery
+  value_en: Hanoi and Northern Vietnam
 body_vi: |
   TGT TIMEX cung cấp cà rốt tươi theo đơn cho khách doanh nghiệp. Vui lòng gửi quy cách, số lượng và lịch giao để nhân viên kinh doanh báo giá theo mùa vụ hiện tại.
 body_en: |
