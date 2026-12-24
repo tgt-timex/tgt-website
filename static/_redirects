@@ -1,5 +1,6 @@
 # Netlify redirects – tgt.com.vn
-/                 /vi/            301
+/                 /vi/            200
+/index.html       /vi/            301
 /vi/du-an         /vi/nang-luc/   301
 /vi/du-an/*       /vi/nang-luc/   301
 /en/du-an         /en/nang-luc/   301
