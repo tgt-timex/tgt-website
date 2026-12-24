@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import quote_block %}
+{% set title_tag = pick(pg,'title',lang) %}
+{% set meta_desc = pick(pg,'summary',lang) %}
+{% set VI = {
+ 'trust':'<path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+ 'quality':'<circle cx="12" cy="9" r="5"/><path d="M8.5 13l-1.5 8 5-3 5 3-1.5-8"/>',
+ 'partner':'<path d="M3 12l4-4 4 3 3-3 7 6"/><path d="M7 8l-4 4 6 6 2-2"/><path d="M14 8l7 6-5 5-3-3"/>',
+ 'transparent':'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/><path d="M8.5 11h5"/>',
+ 'improve':'<path d="M4 18l5-5 4 3 7-8"/><path d="M15 8h5v5"/>'} %}
+{% block main %}
+<section class="ph-hd about-hd"><div class="wrap"><nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / {{ pick(pg,'title',lang) }}</nav>
+<h1>{{ pick(pg,'title',lang) }}</h1><p class="lead">{{ pick(pg,'intro',lang) }}</p></div></section>
+
+<section class="sec"><div class="wrap vm">
+  <div class="vm-card vm-vision"><span class="vm-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="eyebrow dk">{{ 'Tầm nhìn' if lang=='vi' else 'Vision' }}</span><p>{{ pick(pg,'vision',lang) }}</p></div>
+  <div class="vm-card vm-mission"><span class="vm-ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>
+    <span class="eyebrow dk">{{ 'Sứ mệnh' if lang=='vi' else 'Mission' }}</span><p>{{ pick(pg,'mission',lang) }}</p></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="sh"><div><span class="eyebrow dk">{{ 'Giá trị cốt lõi' if lang=='vi' else 'Core values' }}</span><h2>{{ 'Những điều chúng tôi giữ trong mọi đơn hàng' if lang=='vi' else 'What we hold to in every order' }}</h2></div></div>
+  <div class="vals">{% for v in pg['values'] %}<div class="val v{{ loop.index }}"><span class="val-ic"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ VI.get(v.key,'')|safe }}</svg></span><h3>{{ pick(v,'title',lang) }}</h3><p>{{ pick(v,'text',lang) }}</p></div>{% endfor %}</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sh"><div><span class="eyebrow dk">{{ 'Định hướng phát triển' if lang=='vi' else 'Development roadmap' }}</span><h2>{{ 'Từng bước đi sâu vào chuỗi giá trị nông sản' if lang=='vi' else 'Step by step along the value chain' }}</h2></div></div>
+  <ol class="road">{% for r in pg.roadmap %}<li><span class="road-when">{{ pick(r,'when',lang) }}</span><h3>{{ pick(r,'title',lang) }}</h3><p>{{ pick(r,'text',lang) }}</p></li>{% endfor %}</ol>
+</div></section>
+
+<section class="sec alt"><div class="wrap legal">
+  <div><span class="eyebrow dk">{{ 'Thông tin doanh nghiệp' if lang=='vi' else 'Company information' }}</span><h2>{{ site['company_' ~ lang] }}</h2></div>
+  <dl>
+    <dt>{{ t.tax }}</dt><dd>{{ site.tax_code }}</dd>
+    <dt>{{ 'Địa chỉ' if lang=='vi' else 'Address' }}</dt><dd>{{ site['address_' ~ lang] }}</dd>
+    <dt>Hotline / Zalo</dt><dd><a href="tel:{{ site.phone }}">{{ site.phone_display }}</a></dd>
+    <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+  </dl>
+</div></section>
+{{ quote_block(t, lang, P, products, site) }}
+{% endblock %}

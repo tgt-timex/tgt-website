@@ -182,7 +182,9 @@ def main():
             write(burl(b), 'post.html', **base, b=b, related=same, next_ep=nxt,
                   page_alt=alt(f"/vi/tin-tuc/{b['slug']}/", f"/en/tin-tuc/{b.get('slug_en') or b['slug']}/"))
 
-        for slug in ('gioi-thieu', 'tuyen-dung'):
+        write(f'{P}/gioi-thieu/', 'about.html', **base, pg=pages['gioi-thieu'],
+              page_alt=alt('/vi/gioi-thieu/', '/en/gioi-thieu/'))
+        for slug in ('tuyen-dung',):
             write(f'{P}/{slug}/', 'page.html', **base, pg=pages[slug], extra=[],
                   page_alt=alt(f'/vi/{slug}/', f'/en/{slug}/'))
         write(f'{P}/nang-luc/', 'page.html', **base, pg=pages['nang-luc'],

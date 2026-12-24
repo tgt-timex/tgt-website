@@ -1,27 +1,58 @@
 title_vi: Về TGT TIMEX
 title_en: About TGT TIMEX
 slug: gioi-thieu
-summary_vi: Công ty Cổ phần Xuất nhập khẩu Thương mại TGT nhập khẩu và phân phối nông sản hạt, nông sản khô và nông sản tươi cho cơ sở chế biến, bếp ăn và đại lý tại Hà Nội và miền Bắc.
-summary_en: TGT Import Export Trading JSC imports and distributes seeds, beans, dried and fresh produce to processors, kitchens and distributors in Hanoi and Northern Vietnam.
-body_vi: |
-  ## Chúng tôi làm gì
-
-  TGT TIMEX nhập khẩu theo container và phân phối **đậu tương, vừng, đậu xanh** – ba mặt hàng chủ lực – cùng nông sản khô (mộc nhĩ, nấm hương, đường) và nông sản tươi (hành tây, tỏi, gừng, khoai tây, cà rốt). Khách hàng của chúng tôi là cơ sở đậu phụ, sữa đậu nành, xưởng bánh kẹo, cơ sở ép dầu, bếp ăn công nghiệp, nhà hàng và đại lý.
-
-  ## Cách chúng tôi làm việc
-
-  - **Đúng hàng, đúng chứng từ:** mỗi lô có hóa đơn VAT, chứng từ kiểm dịch, C/O; hàng non-GMO có giấy chứng nhận theo lô.
-  - **Gửi mẫu trước:** khách kiểm tra mẫu trước khi ký hợp đồng.
-  - **Kho và vận chuyển:** lưu kho tại kho đối tác ven Hà Nội, giao hàng bằng xe đối tác theo lịch của khách.
-  - **Minh bạch:** không hứa điều chưa làm được; quy cách ghi trong hợp đồng là quy cách giao.
-
-  ## Thông tin pháp lý
-
-  - Tên công ty: Công ty Cổ phần Xuất nhập khẩu Thương mại TGT (TGT TIMEX)
-  - Mã số thuế: 0111571986
-  - Địa chỉ: C39-13 KĐT Geleximco, đường Lê Trọng Tấn, phường Dương Nội, TP. Hà Nội
-  - Điện thoại, Zalo: 0329 575 866 · Email: tgttimex@gmail.com
-body_en: |
-  TGT TIMEX imports soybeans, sesame and mung beans by container and distributes them, together with dried goods and fresh produce, to food processors, kitchens and distributors in Hanoi and Northern Vietnam. Every lot comes with a VAT invoice, phytosanitary certificate and C/O; samples are available before contract.
-
-  Tax code 0111571986 · C39-13 Geleximco Urban Area, Le Trong Tan Street, Duong Noi Ward, Hanoi · Zalo 0329 575 866 · tgttimex@gmail.com
+summary_vi: Công ty Cổ phần Xuất nhập khẩu Thương mại TGT nhập khẩu và phân phối nông sản hạt, nông sản khô và nông sản tươi cho đại lý, cơ sở chế biến và bếp ăn tại Hà Nội và miền Bắc.
+summary_en: TGT Import Export Trading JSC imports and distributes seeds, beans, dried and fresh produce to distributors, food processors and kitchens in Hanoi and Northern Vietnam.
+intro_vi: TGT TIMEX nhập khẩu theo container và phân phối đậu tương, vừng, đậu xanh – ba mặt hàng chủ lực – cùng nông sản khô và nông sản tươi. Chúng tôi làm việc với cơ sở đậu phụ, sữa đậu nành, xưởng bánh kẹo, cơ sở ép dầu, bếp ăn, nhà hàng và đại lý, với một nguyên tắc đơn giản – đúng hàng, đủ chứng từ, giao đúng hẹn.
+intro_en: TGT TIMEX imports soybeans, sesame and mung beans by container, alongside dried and fresh produce, for tofu and soy-milk makers, confectioners, oil pressers, kitchens, restaurants and distributors. Our rule is simple – the right goods, full documents, on-time delivery.
+vision_vi: Trở thành đầu mối cung ứng nông sản hạt nhập khẩu đáng tin cậy của các đại lý và cơ sở chế biến thực phẩm ở miền Bắc, từng bước tham gia sâu hơn vào chuỗi giá trị từ nguồn nguyên liệu đến sản phẩm sơ chế mang thương hiệu TGT.
+vision_en: To be a trusted supplier of imported seeds and beans for distributors and food processors in Northern Vietnam, moving step by step along the value chain from raw materials to TGT-branded processed products.
+mission_vi: Mang nguồn nông sản ổn định, rõ nguồn gốc, đúng quy cách đến tay khách hàng với giá hợp lý; lo trọn phần nhập khẩu, thủ tục, kho và giao hàng để khách hàng tập trung vào sản xuất và kinh doanh của mình.
+mission_en: To deliver stable, traceable, on-spec produce at fair prices, handling import, customs, storage and delivery so our customers can focus on their own production and sales.
+values:
+- key: trust
+  title_vi: Chữ tín
+  title_en: Integrity
+  text_vi: Quy cách ghi trong hợp đồng là quy cách giao. Không hứa điều chưa làm được.
+  text_en: The specification in the contract is the specification we deliver. We do not promise what we cannot do.
+- key: quality
+  title_vi: Chất lượng kiểm chứng được
+  title_en: Verifiable quality
+  text_vi: Gửi mẫu trước, kiểm tra độ ẩm và tạp chất, đủ hóa đơn VAT, kiểm dịch, C/O cho từng lô.
+  text_en: Samples first, moisture and impurity checks, VAT invoice, phytosanitary and C/O for every lot.
+- key: partner
+  title_vi: Đồng hành cùng khách hàng
+  title_en: Partnership
+  text_vi: Hiểu lịch sản xuất và mùa vụ của khách để chủ động nguồn hàng, chia lô giao phù hợp.
+  text_en: We plan supply around our customers' production schedules and seasons, splitting deliveries to fit.
+- key: transparent
+  title_vi: Minh bạch
+  title_en: Transparency
+  text_vi: Giá, chứng từ, nguồn gốc và tình trạng đơn hàng rõ ràng. Kho và xe của đối tác ghi rõ là đối tác.
+  text_en: Clear pricing, documents, origin and order status. Partner warehouses and trucks are named as partners.
+- key: improve
+  title_vi: Cải tiến liên tục
+  title_en: Continuous improvement
+  text_vi: Theo dõi thị trường, lắng nghe phản hồi để cải thiện nguồn hàng, dịch vụ và sản phẩm mỗi năm.
+  text_en: We follow the market and customer feedback to improve sourcing, service and products every year.
+roadmap:
+- when_vi: '2027'
+  when_en: '2027'
+  title_vi: Nhập khẩu và phân phối
+  title_en: Import and distribution
+  text_vi: Tập trung đậu tương (GMO thực phẩm và non-GMO), vừng, đậu xanh cho đại lý và cơ sở chế biến tại Hà Nội và miền Bắc; bổ sung các thành phẩm khô từ đậu tương như váng đậu, protein đậu nành.
+  text_en: Focus on food-grade and non-GMO soybeans, sesame and mung beans for distributors and processors in Hanoi and the North; add dried soy products such as tofu skin and soy protein.
+- when_vi: Từ cuối 2027
+  when_en: From late 2027
+  title_vi: Sơ chế và đóng gói
+  title_en: Cleaning and packing
+  text_vi: Làm sạch, phân loại, đóng gói nhỏ 1–5–25 kg mang thương hiệu TGT cho bếp ăn, siêu thị và bán trực tuyến.
+  text_en: Cleaning, grading and packing in 1–5–25 kg TGT-branded bags for kitchens, supermarkets and online sales.
+- when_vi: Từ 2028
+  when_en: From 2028
+  title_vi: Chế biến liên kết
+  title_en: Partner processing
+  text_vi: Hợp tác với cơ sở chế biến uy tín để phát triển sản phẩm từ đậu tương non-GMO, không tự đầu tư nhà máy lớn.
+  text_en: Work with reputable processors to develop non-GMO soy products, without building large plants of our own.
+body_vi: ''
+body_en: ''

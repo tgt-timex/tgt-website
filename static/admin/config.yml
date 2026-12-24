@@ -105,8 +105,30 @@ collections:
   - name: pages
     label: Trang tĩnh
     files:
-      - { label: "Về TGT", name: gioi-thieu, file: content/pages/gioi-thieu.yml, fields: &pagefields [{label: "Tiêu đề", name: title_vi, widget: string}, {label: "Đường dẫn", name: slug, widget: hidden}, {label: "Mô tả ngắn", name: summary_vi, widget: text}, {label: "Nội dung", name: body_vi, widget: markdown}, {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}, {label: "Mô tả ngắn (EN)", name: summary_en, widget: text, required: false}, {label: "Nội dung (EN)", name: body_en, widget: markdown, required: false}] }
-      - { label: "Năng lực cung ứng", name: nang-luc, file: content/pages/nang-luc.yml, fields: *pagefields }
+      - label: "Về TGT"
+        name: gioi-thieu
+        file: content/pages/gioi-thieu.yml
+        fields:
+          - {label: "Tiêu đề", name: title_vi, widget: string}
+          - {label: "Đường dẫn", name: slug, widget: hidden}
+          - {label: "Mô tả ngắn (SEO)", name: summary_vi, widget: text}
+          - {label: "Đoạn giới thiệu", name: intro_vi, widget: text}
+          - {label: "Tầm nhìn", name: vision_vi, widget: text}
+          - {label: "Sứ mệnh", name: mission_vi, widget: text}
+          - label: "Giá trị cốt lõi"
+            name: values
+            widget: list
+            fields: [{label: "Mã icon (trust/quality/partner/transparent/improve)", name: key, widget: string}, {label: "Tên", name: title_vi, widget: string}, {label: "Mô tả", name: text_vi, widget: text}, {label: "Tên (EN)", name: title_en, widget: string, required: false}, {label: "Mô tả (EN)", name: text_en, widget: text, required: false}]
+          - label: "Định hướng phát triển"
+            name: roadmap
+            widget: list
+            fields: [{label: "Mốc thời gian", name: when_vi, widget: string}, {label: "Tiêu đề", name: title_vi, widget: string}, {label: "Nội dung", name: text_vi, widget: text}, {label: "Mốc (EN)", name: when_en, widget: string, required: false}, {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}, {label: "Nội dung (EN)", name: text_en, widget: text, required: false}]
+          - {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}
+          - {label: "Mô tả ngắn (EN)", name: summary_en, widget: text, required: false}
+          - {label: "Giới thiệu (EN)", name: intro_en, widget: text, required: false}
+          - {label: "Tầm nhìn (EN)", name: vision_en, widget: text, required: false}
+          - {label: "Sứ mệnh (EN)", name: mission_en, widget: text, required: false}
+      - { label: "Năng lực cung ứng", name: nang-luc, file: content/pages/nang-luc.yml, fields: &pagefields [{label: "Tiêu đề", name: title_vi, widget: string}, {label: "Đường dẫn", name: slug, widget: hidden}, {label: "Mô tả ngắn", name: summary_vi, widget: text}, {label: "Nội dung", name: body_vi, widget: markdown}, {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}, {label: "Mô tả ngắn (EN)", name: summary_en, widget: text, required: false}, {label: "Nội dung (EN)", name: body_en, widget: markdown, required: false}] }
       - { label: "Tuyển dụng", name: tuyen-dung, file: content/pages/tuyen-dung.yml, fields: *pagefields }
 
   - name: banners
