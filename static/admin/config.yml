@@ -113,6 +113,10 @@ collections:
           - {label: "Đường dẫn", name: slug, widget: hidden}
           - {label: "Mô tả ngắn (SEO)", name: summary_vi, widget: text}
           - {label: "Đoạn giới thiệu", name: intro_vi, widget: text}
+          - label: "Hành trình phát triển"
+            name: history
+            widget: list
+            fields: [{label: "Năm", name: year, widget: string}, {label: "Tiêu đề", name: title_vi, widget: string}, {label: "Nội dung", name: text_vi, widget: text}, {label: "Tiêu đề (EN)", name: title_en, widget: string, required: false}, {label: "Nội dung (EN)", name: text_en, widget: text, required: false}]
           - {label: "Tầm nhìn", name: vision_vi, widget: text}
           - {label: "Sứ mệnh", name: mission_vi, widget: text}
           - label: "Giá trị cốt lõi"
