@@ -2,8 +2,8 @@
 {% from '_macros.html' import bcard, quote_block %}
 {% set title_tag = pick(b,'title',lang) %}
 {% set meta_desc = pick(b,'summary',lang) %}
-{% set og_image = b.image %}
-{% block head %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ pick(b,'title',lang)|tojson }},"image":"{{ site.site_url }}{{ b.image }}","datePublished":"{{ b.date }}","publisher":{"@type":"Organization","name":"TGT TIMEX"}}</script>{% endblock %}
+{% set bimg = b.image_en if lang == 'en' and b.image_en else b.image %}{% set og_image = bimg %}
+{% block head %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ pick(b,'title',lang)|tojson }},"image":"{{ site.site_url }}{{ bimg }}","datePublished":"{{ b.date }}","publisher":{"@type":"Organization","name":"TGT TIMEX"}}</script>{% endblock %}
 {% block main %}
 {% set listurl = P ~ ('/chuyen-nha-nong/' if b.category == 'chuyen-nha-nong' else '/giai-phap/' if b.category == 'giai-phap' else '/tin-tuc/') %}
 <article class="sec post {{ 'is-story' if b.category == 'chuyen-nha-nong' }}">
@@ -12,7 +12,7 @@
     {% if b.series %}<span class="tag tag-story">{{ b['series_' ~ lang] or b.series }} · {{ t.episode }} {{ b.episode }}</span>{% else %}<span class="tag">{{ pcat_name[b.category] }}</span>{% endif %}
     <h1>{{ pick(b,'title',lang) }}</h1>
     <p class="meta">{{ b.date }} · {{ site.brand }}</p>
-    <img class="post-img" src="{{ b.image }}" alt="{{ pick(b,'title',lang) }}" width="760" height="507">
+    <img class="post-img" src="{{ bimg }}" alt="{{ pick(b,'title',lang) }}" width="760" height="507">
     <div class="prose">{{ pick(b,'body',lang)|md|safe }}</div>
     {% if lang == 'en' and t.en_note and (b.body_en or '')|length < 400 %}<p class="small"><a href="/vi/tin-tuc/{{ b.slug }}/">{{ t.en_note }}</a></p>{% endif %}
     {% if next_ep %}<a class="next-ep" href="{{ burl(next_ep) }}">{{ t.episode }} {{ next_ep.episode }}: {{ pick(next_ep,'title',lang).split(': ',1)[-1] }} →</a>{% endif %}

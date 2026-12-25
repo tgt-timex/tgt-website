@@ -1,12 +1,12 @@
 {% macro pcard(p, lang, purl, cat_name, t) -%}
 <a class="card pc" href="{{ purl(p) }}">
-  <div class="ph"><img src="{{ p.image }}" alt="{{ pick(p,'title',lang) }}" loading="lazy" width="760" height="507"></div>
+  <div class="ph"><img src="{{ p.image_en if lang == 'en' and p.image_en else p.image }}" alt="{{ pick(p,'title',lang) }}" loading="lazy" width="760" height="507"></div>
   <div class="cb"><span class="tag">{{ cat_name[p.category] }}</span><h3>{{ pick(p,'title',lang) }}</h3><p>{{ pick(p,'summary',lang)|truncate(130, True, '…') }}</p><span class="more">{{ t.details }} →</span></div>
 </a>
 {%- endmacro %}
 {% macro bcard(b, lang, burl, pcat_name, t) -%}
 <a class="card bc" href="{{ burl(b) }}" data-cat="{{ b.category }}">
-  <div class="ph"><img src="{{ b.image }}" alt="{{ pick(b,'title',lang) }}" loading="lazy" width="760" height="507">{% if b.series %}<span class="ep">{{ t.episode }} {{ b.episode }}</span>{% endif %}</div>
+  <div class="ph"><img src="{{ b.image_en if lang == 'en' and b.image_en else b.image }}" alt="{{ pick(b,'title',lang) }}" loading="lazy" width="760" height="507">{% if b.series %}<span class="ep">{{ t.episode }} {{ b.episode }}</span>{% endif %}</div>
   <div class="cb"><span class="tag {{ 'tag-story' if b.category == 'chuyen-nha-nong' }}">{{ pcat_name[b.category] }}</span><h3>{{ pick(b,'title',lang) }}</h3><p>{{ pick(b,'summary',lang)|truncate(140, True, '…') }}</p><span class="meta">{{ b.date }}</span></div>
 </a>
 {%- endmacro %}
