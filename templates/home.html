@@ -6,7 +6,7 @@
 {% block main %}
 <section class="hero-slider" aria-roledescription="carousel" aria-label="{{ 'Banner' }}">
 {% for s in banners if not s.until or s.until|string >= now.isoformat() %}
-  {% set link = s.link if s.link.startswith('#') or s.link.startswith('http') else P ~ '/' ~ s.link.strip('/') ~ '/' %}
+  {% set lk = s['link_' ~ lang] or s.link %}{% set link = lk if lk.startswith('#') or lk.startswith('http') else P ~ '/' ~ lk.strip('/') ~ '/' %}
   <div class="hero slide slide-{{ s.style or 'navy' }}{{ ' on' if loop.first }}" {% if s.until %}data-until="{{ s.until }}"{% endif %} role="group" aria-roledescription="slide" aria-label="{{ loop.index }} / {{ loop.length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
     <img class="hero-bg" src="{{ s.image }}" alt="{{ s['alt_' ~ lang] or s.alt_vi }}" {{ 'fetchpriority="high"' if loop.first else 'loading="lazy"' }}>
     <div class="wrap hero-in">

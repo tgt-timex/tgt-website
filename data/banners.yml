@@ -34,6 +34,55 @@ banners:
   link: '#bao-gia'
   zalo: true
   until: '2027-02-21'
+- key: dau-tuong-my
+  style: navy
+  image: /img/site/banner-dau-tuong-my.webp
+  alt_vi: Nắm hạt đậu tương Mỹ loại 1 tại kho TGT
+  alt_en: A handful of US Grade 1 soybeans at the TGT warehouse
+  eyebrow_vi: Đậu tương Mỹ Grade 1 · Hàng sẵn kho Hà Nội
+  eyebrow_en: US Grade 1 soybeans · In stock in Hanoi
+  title_vi: Đậu tương Mỹ loại 1 cho lò đậu phụ, sữa đậu nành và giá đỗ
+  title_en: US Grade 1 soybeans for tofu, soy milk and bean sprout producers
+  lead_vi: Nhập khẩu chính ngạch, có tờ khai hải quan và chứng từ kiểm dịch từng lô. Hạt đều, lấy mẫu chạy thử trước khi nhập số lượng; giao Hà Nội và các tỉnh lân cận qua đối tác vận chuyển.
+  lead_en: Officially imported with customs and phytosanitary documents for every lot. Even beans; test a sample before ordering volume. Delivery across Hanoi and nearby provinces through our transport partners.
+  button_vi: Xem sản phẩm
+  button_en: View product
+  link: san-pham/dau-tuong-dau-nanh-hat-chat-luong-cao
+  link_en: san-pham/non-gmo-soybeans
+  zalo: true
+  points_vi: [Chứng từ từng lô, Gửi mẫu chạy thử, Giao qua đối tác vận chuyển]
+  points_en: [Documents for every lot, Samples to test, Delivery via transport partners]
+- key: vung-tet
+  style: navy
+  image: /img/site/banner-vung-tet.webp
+  alt_vi: Kho bao vừng trắng bóc vỏ nhập khẩu từ Pakistan
+  alt_en: Bags of hulled sesame imported from Pakistan
+  eyebrow_vi: Hàng Tết · Vừng trắng bóc vỏ Pakistan
+  eyebrow_en: For Tết · Hulled sesame from Pakistan
+  title_vi: Vừng vụ mới cho xưởng bánh kẹo mùa Tết Đinh Mùi 2027
+  title_en: New-crop sesame for confectioners this Tết season
+  lead_vi: Bao 25 kg, sản xuất 11/2026, hạn dùng 11/2028. Tết rơi vào 06/02/2027, hải quan và vận tải nghỉ dài – Quý khách nên chốt đơn sớm để kịp giao trước Tết.
+  lead_en: 25 kg bags, produced 11/2026, best before 11/2028. Tết falls on 6 February 2027 and customs and transport close for a long break, so please order early.
+  button_vi: Nhận báo giá vừng
+  button_en: Get a sesame quote
+  link: '#bao-gia'
+  zalo: true
+  until: '2027-02-05'
+- key: fanpage
+  style: green
+  image: /img/site/banner-fanpage.webp
+  alt_vi: Container hàng nhập khẩu của TGT tại cảng
+  alt_en: A TGT import container at the port
+  eyebrow_vi: Theo dõi TGT TIMEX trên Facebook
+  eyebrow_en: Follow TGT TIMEX on Facebook
+  title_vi: Cập nhật hàng về, lịch giao và thị trường nông sản mỗi tuần
+  title_en: Weekly updates on arrivals, deliveries and the agri market
+  lead_vi: Theo dõi page Công ty CP XNK TM TGT để biết sớm lô hàng mới về kho, mẫu hàng thực tế và các bài chia sẻ kinh nghiệm chọn đậu tương, vừng, đậu xanh.
+  lead_en: Follow our company page to hear first about new arrivals, see real stock photos and read practical tips on choosing soybeans, sesame and mung beans.
+  button_vi: Theo dõi page TGT
+  button_en: Follow our page
+  link: https://www.facebook.com/profile.php?id=61591825996351
+  zalo: true
 - key: tuyen-dung
   style: green
   image: /img/site/banner-tuyen-dung.svg
