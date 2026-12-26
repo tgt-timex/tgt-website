@@ -21,6 +21,16 @@
   <div class="hs-nav"><button class="hs-prev" aria-label="{{ 'Banner trước' if lang=='vi' else 'Previous' }}">‹</button><div class="hs-dots"></div><button class="hs-next" aria-label="{{ 'Banner sau' if lang=='vi' else 'Next' }}">›</button></div>
 </section>
 
+<section class="sec mkt">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow dk">{{ 'Thị trường · cập nhật liên tục' if lang=='vi' else 'Market · updated regularly' }}</span><h2>{{ 'Tin thị trường nông sản mới nhất' if lang=='vi' else 'Latest agri-market news' }}</h2></div><a class="lnk" href="{{ P }}/tin-tuc/">{{ t.view_all }} →</a></div>
+    {% if latest %}<div class="mkt-grid">
+      {% set m = latest[0] %}<a class="mkt-main" href="{{ burl(m) }}"><img src="{{ m.image_en if lang == 'en' and m.image_en else m.image }}" alt="{{ pick(m,'title',lang) }}" loading="lazy" width="760" height="507"><span class="mkt-cap"><span class="tag">{{ pcat_name[m.category] }}</span><span class="mkt-date">{{ (m.date|string).split('-')|reverse|join('/') }}</span><h3>{{ pick(m,'title',lang) }}</h3><p>{{ pick(m,'summary',lang)|truncate(150, True, '…') }}</p></span></a>
+      <div class="mkt-side">{% for b in latest[1:] %}<a class="mkt-item" href="{{ burl(b) }}"><img src="{{ b.image_en if lang == 'en' and b.image_en else b.image }}" alt="{{ pick(b,'title',lang) }}" loading="lazy" width="760" height="507"><span><span class="mkt-date">{{ (b.date|string).split('-')|reverse|join('/') }}</span><h3>{{ pick(b,'title',lang) }}</h3></span></a>{% endfor %}</div>
+    </div>{% endif %}
+  </div>
+</section>
+
 <section class="sec">
   <div class="wrap">
     <div class="sh"><div><span class="eyebrow dk">{{ 'Sản phẩm lõi' if lang=='vi' else 'Core products' }}</span><h2>{{ 'Ba mặt hàng hạt chủ lực' if lang=='vi' else 'Our three core products' }}</h2></div><a class="lnk" href="{{ P }}/san-pham/">{{ t.view_all }} →</a></div>
@@ -64,12 +74,6 @@
 </section>
 {% endif %}
 
-<section class="sec">
-  <div class="wrap">
-    <div class="sh"><div><span class="eyebrow dk">{{ t.nav_news }}</span><h2>{{ t.latest_posts }}</h2></div><a class="lnk" href="{{ P }}/tin-tuc/">{{ t.view_all }} →</a></div>
-    <div class="g3">{% for b in latest %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div>
-  </div>
-</section>
 
 {{ quote_block(t, lang, P, products, site) }}
 {% endblock %}

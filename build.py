@@ -156,7 +156,7 @@ def main():
               featured=[p for p in products if p.get('featured')],
               fresh=[p for p in products if p['category'] == 'nong-san-tuoi'],
               others=[p for p in products if p['category'] in ('nong-san-kho', 'che-bien', 'xuat-khau', 'tim-nguon')],
-              latest=[b for b in posts if b['category'] in ('thi-truong', 'san-pham-chu-luc')][:3], stories=stories[:3],
+              latest=[b for b in posts if b['category'] in ('thi-truong', 'san-pham-chu-luc')][:4], stories=stories[:3],
               solutions=[b for b in posts if b['category'] == 'giai-phap'])
 
         groups = [(c, [p for p in products if p['category'] == c['key']]) for c in site['product_categories']]

@@ -84,16 +84,16 @@ banners:
   link: https://www.facebook.com/profile.php?id=61591825996351
   zalo: true
 - key: tuyen-dung
-  style: green
-  image: /img/site/banner-tuyen-dung.svg
-  alt_vi: Minh hoạ đội ngũ TGT
-  alt_en: TGT team illustration
-  eyebrow_vi: TGT TIMEX tuyển dụng
-  eyebrow_en: We are hiring
-  title_vi: Cùng TGT phát triển kênh nhập khẩu và phân phối nông sản
-  title_en: Grow with TGT in agricultural import and distribution
-  lead_vi: Đang tuyển Nhân viên kinh doanh nông sản B2B, Chuyên viên mua hàng, Sales Admin và Kế toán doanh nghiệp XNK tại Hà Nội. Thu nhập 12–30 triệu đồng, thưởng theo kết quả.
-  lead_en: Open roles in Hanoi — B2B sales, purchasing and sourcing, sales admin and import-export accountant. Pay VND 12–30 million per month plus performance bonus.
+  style: navy
+  image: https://images.unsplash.com/photo-1758518730384-be3d205838e8?auto=format&fit=crop&w=1600&q=80
+  alt_vi: Nhà tuyển dụng bắt tay ứng viên sau buổi phỏng vấn
+  alt_en: An HR manager shaking hands with a candidate after an interview
+  eyebrow_vi: TGT TIMEX tuyển dụng · Làm việc tại Hà Nội
+  eyebrow_en: We are hiring · Based in Hanoi
+  title_vi: Gia nhập đội ngũ TGT – thu nhập 12–30 triệu, thưởng theo kết quả
+  title_en: Join the TGT team – VND 12–30 million a month plus bonus
+  lead_vi: 4 vị trí đang mở – Nhân viên kinh doanh nông sản B2B, Chuyên viên mua hàng, Sales Admin, Kế toán doanh nghiệp XNK. Làm việc trực tiếp với hàng nhập khẩu, khách hàng nhà máy và đại lý trên toàn quốc.
+  lead_en: 4 open roles – B2B agri sales, purchasing, sales admin and import-export accountant. Work directly with imported goods and factory and distributor customers nationwide.
   button_vi: Xem vị trí tuyển dụng
   button_en: See open roles
   link: tuyen-dung
