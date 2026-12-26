@@ -5,7 +5,7 @@
 {% block main %}
 <section class="ph-hd"><div class="wrap"><nav class="bc"><a href="{{ P }}/">{{ t.home }}</a> / {{ pick(pg,'title',lang) }}</nav><h1>{{ pick(pg,'title',lang) }}</h1><p class="lead">{{ pick(pg,'summary',lang) }}</p></div></section>
 <section class="sec"><div class="wrap narrow prose">{{ pick(pg,'body',lang)|md|safe }}</div></section>
-{% if pg.slug == 'nang-luc' %}<section class="sec alt"><div class="wrap"><img class="wide-img" src="/img/site/kho-tgt.webp" alt="{{ 'Kho hàng TGT' if lang=='vi' else 'TGT warehouse' }}" loading="lazy"></div></section>{% endif %}
+{% if pg.slug == 'nang-luc' %}<section class="sec alt"><div class="wrap"><img class="wide-img" src="/img/site/banner-kho-that.webp" alt="{{ 'Kho hàng TGT' if lang=='vi' else 'TGT warehouse' }}" loading="lazy"></div></section>{% endif %}
 {% if extra %}<section class="sec"><div class="wrap"><div class="g3">{% for b in extra %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div></div></section>{% endif %}
 {{ quote_block(t, lang, P, products, site) }}
 {% endblock %}

@@ -3,8 +3,8 @@
 banners:
 - key: kho
   style: navy
-  image: /img/site/kho-tgt.webp
-  alt_vi: Kho hàng nông sản của TGT TIMEX
+  image: /img/site/banner-kho-that.webp
+  alt_vi: Bao hàng nông sản nhập khẩu xếp trong kho của TGT TIMEX
   alt_en: TGT TIMEX warehouse
   eyebrow_vi: Nhập khẩu · Kho bãi · Giao hàng tận nơi
   eyebrow_en: Import · Warehousing · Delivery
