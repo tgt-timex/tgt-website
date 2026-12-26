@@ -42,6 +42,15 @@
   </div>
 </section>
 
+{% if stories %}
+<section class="sec story-band">
+  <div class="wrap">
+    <div class="sh"><div><span class="eyebrow">{{ t.nav_stories }}</span><h2>{{ 'Nông sản cũng có chuyện để kể' if lang=='vi' else 'Produce has stories too' }}</h2><p class="sub">{{ t.stories_intro }}</p></div><a class="lnk" href="{{ P }}/chuyen-nha-nong/">{{ t.view_all }} →</a></div>
+    <div class="g3">{% for b in stories %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
 <section class="sec alt">
   <div class="wrap">
     <div class="sh"><div><span class="eyebrow dk">{{ t.nav_capability }}</span><h2>{{ 'Một đầu mối từ cảng đến kho của bạn' if lang=='vi' else 'One contact from port to your door' }}</h2></div><a class="lnk" href="{{ P }}/nang-luc/">{{ 'Xem năng lực' if lang=='vi' else 'Our capabilities' }} →</a></div>
@@ -65,14 +74,6 @@
   </div>
 </section>
 
-{% if stories %}
-<section class="sec story-band">
-  <div class="wrap">
-    <div class="sh"><div><span class="eyebrow">{{ t.nav_stories }}</span><h2>{{ 'Nông sản cũng có chuyện để kể' if lang=='vi' else 'Produce has stories too' }}</h2><p class="sub">{{ t.stories_intro }}</p></div><a class="lnk" href="{{ P }}/chuyen-nha-nong/">{{ t.view_all }} →</a></div>
-    <div class="g3">{% for b in stories %}{{ bcard(b, lang, burl, pcat_name, t) }}{% endfor %}</div>
-  </div>
-</section>
-{% endif %}
 
 
 {{ quote_block(t, lang, P, products, site) }}
