@@ -150,7 +150,7 @@ def main():
 
         news = posts
         stories = [b for b in posts if b['category'] == 'chuyen-nha-nong']
-        stories.sort(key=lambda b: b.get('episode', 0))
+        stories.sort(key=lambda b: b.get('episode', 0), reverse=True)
 
         write(f'{P}/', 'home.html', **base, page_alt=alt('/vi/', '/en/'),
               featured=[p for p in products if p.get('featured')],
