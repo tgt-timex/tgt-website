@@ -27,3 +27,28 @@
   root.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));restart()}x0=null});
   go(0);restart();
 })();
+
+/* Form báo giá: gửi qua AJAX để quay về trang cảm ơn đúng ngôn ngữ của trang đang xem
+   (Netlify chỉ lưu một trang đích cho mỗi tên form, nên không dùng chuyển trang mặc định). */
+(function () {
+  document.querySelectorAll('form.qf').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      if (!window.fetch || !window.FormData || !window.URLSearchParams) return;
+      e.preventDefault();
+      var btn = f.querySelector('button[type="submit"]');
+      if (btn) btn.disabled = true;
+      var target = f.getAttribute('action');
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(f)).toString()
+      }).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        window.location.href = target;
+      }).catch(function () {
+        if (btn) btn.disabled = false;
+        HTMLFormElement.prototype.submit.call(f);
+      });
+    });
+  });
+})();
