@@ -103,7 +103,11 @@ def pick(d, key, lang):
 def main():
     site = yaml.safe_load(open(os.path.join(ROOT, 'data/site.yml'), encoding='utf-8'))
     products = sorted(load('content/products/*.yml'), key=lambda p: (p.get('order', 99), p['slug']))
-    posts = sorted(load('content/posts/*.yml'), key=lambda p: (str(p.get('date', '')), p.get('order', 0)), reverse=True)
+    # Bài có ngày đăng trong tương lai (giờ Việt Nam) được ẩn cho đến đúng ngày
+    from zoneinfo import ZoneInfo
+    today_vn = dt.datetime.now(ZoneInfo('Asia/Ho_Chi_Minh')).date().isoformat()
+    posts = [p for p in load('content/posts/*.yml') if str(p.get('date', ''))[:10] <= today_vn]
+    posts = sorted(posts, key=lambda p: (str(p.get('date', '')), p.get('order', 0)), reverse=True)
     pages = {p['slug']: p for p in load('content/pages/*.yml')}
     banners = (yaml.safe_load(open(os.path.join(ROOT, 'data/banners.yml'), encoding='utf-8')) or {}).get('banners') or []
 

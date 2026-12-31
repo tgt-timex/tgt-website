@@ -1,0 +1,19 @@
+name: Dang bai hang ngay
+# 06:55 gio Viet Nam (23:55 UTC hom truoc): tao commit rong de Netlify dung lai web,
+# cac bai co ngay dang la hom nay se hien ra (build.py an bai co ngay tuong lai).
+on:
+  schedule:
+    - cron: '55 23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "tgt-bot"
+          git config user.email "bot@tgt.com.vn"
+          git commit --allow-empty -m "Dang bai hang ngay $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
+          git push
