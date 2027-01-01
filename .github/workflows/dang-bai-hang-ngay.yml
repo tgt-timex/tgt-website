@@ -1,9 +1,10 @@
 name: Dang bai hang ngay
-# 06:55 gio Viet Nam (23:55 UTC hom truoc): tao commit rong de Netlify dung lai web,
+# 06:10 va 06:40 gio Viet Nam (GitHub hay chay tre lich hen, nen dat 2 luot): tao commit rong de Netlify dung lai web,
 # cac bai co ngay dang la hom nay se hien ra (build.py an bai co ngay tuong lai).
 on:
   schedule:
-    - cron: '55 23 * * *'
+    - cron: '10 23 * * *'
+    - cron: '40 23 * * *'
   workflow_dispatch:
 permissions:
   contents: write
