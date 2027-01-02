@@ -1,6 +1,23 @@
 # Banner trang chủ (chạy lần lượt). Sửa trong /admin → Banner trang chủ.
 # style: navy | tet | green  ·  until: ngày tự ẩn banner (YYYY-MM-DD), để trống = luôn hiện
 banners:
+- key: nam-moi-2027
+  style: tet
+  image: /img/site/banner-nam-moi-2027-phao-hoa.webp
+  alt_vi: Pháo hoa chào năm mới 2027 trên bầu trời Hà Nội
+  alt_en: New Year 2027 fireworks over Hanoi
+  eyebrow_vi: Chào năm mới 2027
+  eyebrow_en: Welcome 2027
+  title_vi: TGT TIMEX chúc mừng năm mới 2027 – Sức khỏe, an khang, thịnh vượng
+  title_en: Happy New Year 2027 from TGT TIMEX
+  lead_vi: Cảm ơn Quý khách hàng, đối tác đã đồng hành cùng TGT trong năm 2026. Chúc Quý vị một năm mới làm ăn thuận lợi – và mời đọc nhận định của chúng tôi về 6 xu hướng nông sản năm 2027.
+  lead_en: Thank you for working with TGT in 2026. We wish you a successful new year – and invite you to read our view on six agri-commodity trends for 2027.
+  button_vi: 6 xu hướng nông sản năm 2027
+  button_en: 6 agri trends for 2027
+  link: tin-tuc/chuc-mung-nam-moi-2027-xu-huong-nong-san
+  link_en: tin-tuc/happy-new-year-2027-agri-trends
+  zalo: true
+  until: '2027-01-15'
 - key: kho
   style: navy
   image: /img/site/banner-kho-that.webp
